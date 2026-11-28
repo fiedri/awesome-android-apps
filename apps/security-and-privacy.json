@@ -50,6 +50,13 @@
             "added": "2026-09-18"
         },
         {
+            "source": "https://github.com/mihomet/mihomet",
+            "added": "2026-11-28",
+            "name": "Mihomet",
+            "description": "Mihomet is an open-source Android client for the Mihomo (Clash.Meta) core. It imports and converts proxy subscriptions, manages proxy groups and routing, and supports Android's VPN service without root as well as root TProxy mode. GPL-3.0 licensed, with signed APK releases available from the project.",
+            "website": "https://github.com/mihomet/mihomet/releases/latest"
+        },
+        {
             "name": "NetGuard",
             "description": "It provides simple and advanced ways to block access to the internet - no root required. Applications and addresses can individually be allowed or denied access to your Wi-Fi and/or mobile connection.",
             "source": "https://github.com/M66B/NetGuard",
