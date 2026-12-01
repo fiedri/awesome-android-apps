@@ -11,6 +11,13 @@
             "playstore": "https://play.google.com/store/apps/details?id=ws.xsoh.etar"
         },
         {
+            "name": "KashCake",
+            "description": "Birthday and anniversary reminders from your contacts. Lists them by date, reminds you on the day or days before, and has a home-screen widget. No internet permission and no account, and it never changes your contacts.",
+            "source": "https://github.com/OneKashLabs/KashCake",
+            "added": "2026-12-01",
+            "website": "https://kashcake.onekash.org"
+        },
+        {
             "name": "Simple Calendar",
             "description": "A simple calendar with events and a customizable widget, optional CalDAV synchronization. You can easily create recurring events and setup reminders, it can also display week numbers. Contains a monthly view and an event list widget where you can customize the color of the text, as well as the alpha and the color of the background.",
             "source": "https://github.com/SimpleMobileTools/Simple-Calendar",
