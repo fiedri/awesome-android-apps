@@ -44,6 +44,7 @@
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
 | **[`KashCake`](https://github.com/OneKashLabs/KashCake "link")** | [📅 Calendars](#calendars) | 2026-12-01 | [`[website]`](https://kashcake.onekash.org "website") |
+| **[`KashPass`](https://github.com/OneKashLabs/KashPass "link")** | [🔑 Password Managers](#password-managers) | 2026-12-01 | [`[website]`](https://kashpass.onekash.org "website") |
 | **[`Mihomet`](https://github.com/mihomet/mihomet "link")** | [🔐 Security and Privacy](#security-and-privacy) | 2026-11-28 | [`[website]`](https://github.com/mihomet/mihomet/releases/latest "website") |
 | **[`Telos Launcher`](https://github.com/koukomin/telos-launcher "link")** | [📱 Launchers](#launchers) | 2026-11-28 | [`[website]`](https://koukomin.github.io/Telos-Launcher/ "website") |
 | **[`Open POS`](https://github.com/onepiece92/openPOS "link")** | [💼 Business](#business) | 2026-11-26 | [`[playstore]`](https://play.google.com/store/apps/details?id=com.brandbuilder.openpos "playstore") [`[website]`](https://onepiece92.github.io/openPOS/ "website") |
@@ -597,6 +598,7 @@
 | App | Status | Description | Stars | Last commit | Links |
 |-----|--------|-------------|-------|-------------|-------|
 | **[`Bitwarden`](https://github.com/bitwarden/mobile "link")** | ![archived](https://img.shields.io/badge/status-archived-inactive) | An open source password manager with End-to-End encryption and cross-platform support. Bitwarden makes it easy to generate, store, and secure unique passwords from any location or device. | 223 | ![last commit](https://img.shields.io/github/last-commit/bitwarden/mobile) | [`[playstore]`](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden "playstore") [`[website]`](https://bitwarden.com "website") |
+| **[`KashPass`](https://github.com/OneKashLabs/KashPass "link")** |  | Opens a KeePass KDBX 4 file through the Android file picker, so the vault can stay in Google Drive or other storage. Edit entries and save back to the same file. No network access, fingerprint unlock, and every save is tested to open in KeePass 2. | ![Stars](https://badgen.net/github/stars/OneKashLabs/KashPass) | ![last commit](https://img.shields.io/github/last-commit/OneKashLabs/KashPass) | [`[website]`](https://kashpass.onekash.org "website") |
 | **[`KeePassDX`](https://github.com/Kunzisoft/KeePassDX "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | A multi-format KeePass manager for Android devices. The app allows creating keys and passwords in a secure way by integrating with the Android design standards. | 7,328 | ![last commit](https://img.shields.io/github/last-commit/Kunzisoft/KeePassDX) | [`[f-droid]`](https://www.f-droid.org/packages/com.kunzisoft.keepass.libre "f-droid") [`[playstore]`](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free "playstore") [`[website]`](https://www.keepassdx.com "website") |
 
 [**`^ back to top ^`**](#title)
