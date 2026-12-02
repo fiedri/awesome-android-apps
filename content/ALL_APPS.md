@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`Wear for AnkiDroid`](https://github.com/nikosavola/Wear-for-AnkiDroid "link")** | [⌚️ Android Wear](#android-wear) | 2026-12-02 | [`[playstore]`](https://play.google.com/store/apps/details?id=fi.nikosavola.wearforankidroid "playstore") |
 | **[`KashCake`](https://github.com/OneKashLabs/KashCake "link")** | [📅 Calendars](#calendars) | 2026-12-01 | [`[website]`](https://kashcake.onekash.org "website") |
 | **[`KashPass`](https://github.com/OneKashLabs/KashPass "link")** | [🔑 Password Managers](#password-managers) | 2026-12-01 | [`[website]`](https://kashpass.onekash.org "website") |
 | **[`Mihomet`](https://github.com/mihomet/mihomet "link")** | [🔐 Security and Privacy](#security-and-privacy) | 2026-11-28 | [`[website]`](https://github.com/mihomet/mihomet/releases/latest "website") |
@@ -57,8 +58,6 @@
 | **[`USB Relay`](https://github.com/enesoglu/android-usb-reverse-tethering "link")** | [🛠 Utilities](#utilities) | 2026-11-16 | [`[website]`](https://enesoglu.github.io/android-usb-reverse-tethering/ "website") |
 | **[`Armbat`](https://github.com/dima-xd/armbat "link")** | [🕹 Emulators](#emulators) | 2026-11-14 | [`[website]`](https://armbat-web.vercel.app/ "website") |
 | **[`Quire`](https://github.com/vitofico/quire "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-11-10 | [`[f-droid]`](https://f-droid.org/packages/io.theficos.quire "f-droid") |
-| **[`Spunto`](https://github.com/vitofico/spunto "link")** | [👩‍🔧 Productivity](#productivity) | 2026-11-10 |  |
-| **[`Usuals`](https://github.com/vitofico/usuals "link")** | [🏠 Life Style](#life-style) | 2026-11-10 |  |
 
 ## App Status
 | Status | Meaning |
@@ -100,6 +99,7 @@
 | **[`LapseFace`](https://github.com/matteolobello/lapseface "link")** | ![license_not_detected](https://img.shields.io/badge/status-license_not_detected-lightgrey) | A watch face that allows you to create time-lapses. (Archived) | 7 | ![last commit](https://img.shields.io/github/last-commit/matteolobello/lapseface) |  |
 | **[`LCARS Watchface`](https://github.com/llelectronics/lcars-v1-watchface-asteroidos "link")** | ![license_not_detected](https://img.shields.io/badge/status-license_not_detected-lightgrey) | A Star Trek LCARS-themed watch face specifically for AsteroidOS. | 3 | ![last commit](https://img.shields.io/github/last-commit/llelectronics/lcars-v1-watchface-asteroidos) |  |
 | **[`Tip Calculator`](https://github.com/mbcrump/FirstGoogleWearableApp "link")** | ![archived](https://img.shields.io/badge/status-archived-inactive) | A simple, voice-activated tip calculator for Wear OS. | 11 | ![last commit](https://img.shields.io/github/last-commit/mbcrump/FirstGoogleWearableApp) |  |
+| **[`Wear for AnkiDroid`](https://github.com/nikosavola/Wear-for-AnkiDroid "link")** |  | Unofficial Wear OS companion for AnkiDroid. Review your due flashcards and grade them from the wrist, offline, with answers written back to AnkiDroid through the phone app. | ![Stars](https://badgen.net/github/stars/nikosavola/Wear-for-AnkiDroid) | ![last commit](https://img.shields.io/github/last-commit/nikosavola/Wear-for-AnkiDroid) | [`[playstore]`](https://play.google.com/store/apps/details?id=fi.nikosavola.wearforankidroid "playstore") |
 | **[`Wear for Swarm`](https://github.com/sealskej/wear-for-swarm "link")** | ![license_not_detected](https://img.shields.io/badge/status-license_not_detected-lightgrey) | A client for Swarm (Foursquare) on Wear OS. (Archived) | 20 | ![last commit](https://img.shields.io/github/last-commit/sealskej/wear-for-swarm) |  |
 | **[`Wear Notify for Reddit`](https://github.com/emmaguy/wear-notify-for-reddit "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | Get Reddit notifications directly on your Wear OS device. | 49 | ![last commit](https://img.shields.io/github/last-commit/emmaguy/wear-notify-for-reddit) |  |
 | **[`Wear Offline Notes`](https://github.com/soygabimoreno/Wear-Offline-Notes "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | A simple offline note-taking application for Wear OS. | 8 | ![last commit](https://img.shields.io/github/last-commit/soygabimoreno/Wear-Offline-Notes) |  |

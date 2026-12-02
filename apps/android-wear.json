@@ -57,6 +57,13 @@
             "added": "2026-09-16"
         },
         {
+            "name": "Wear for AnkiDroid",
+            "description": "Unofficial Wear OS companion for AnkiDroid. Review your due flashcards and grade them from the wrist, offline, with answers written back to AnkiDroid through the phone app.",
+            "source": "https://github.com/nikosavola/Wear-for-AnkiDroid",
+            "added": "2026-12-02",
+            "playstore": "https://play.google.com/store/apps/details?id=fi.nikosavola.wearforankidroid"
+        },
+        {
             "name": "Wear for Swarm",
             "description": "A client for Swarm (Foursquare) on Wear OS. (Archived)",
             "source": "https://github.com/sealskej/wear-for-swarm",
