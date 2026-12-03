@@ -65,6 +65,12 @@
             "added": "2026-09-16"
         },
         {
+            "name": "PillLog",
+            "description": "Offline medication diary and pill reminder with grouped notifications, intake history, fractional stock tracking, PDF/CSV export, and encrypted local backups. No INTERNET permission, ads, trackers, accounts, or subscriptions.",
+            "source": "https://github.com/inchigor/PillLog",
+            "added": "2026-12-03"
+        },
+        {
             "name": "RunnerUp",
             "description": "An open-source run tracker for tracking fitness activities.",
             "source": "https://github.com/jonasoreland/runnerup",
