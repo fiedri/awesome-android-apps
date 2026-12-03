@@ -346,7 +346,7 @@
         },
         {
             "name": "Maglev",
-            "description": "Free Android app for torrents, normal links and videos from web pages. It searches 40+ sources at once, can stream a torrent while it downloads, and has a built-in browser with tabs and ad blocking that finds videos and files on a page. No ads, no account, no tracking.",
+            "description": "Free, open-source Android download manager for normal links, web videos and torrents. It searches 40+ sources at once, can stream a torrent while it downloads, and has a built-in browser with tabs and ad blocking that finds videos and files on a page. No ads, no account, no tracking.",
             "source": "https://github.com/Kaos599/Maglev",
             "added": "2026-12-03",
             "website": "https://harshdayal.dev/maglev"
