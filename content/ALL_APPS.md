@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`Fana Cumik`](https://github.com/MasFana/FanaCumik-App "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-12-05 | [`[website]`](https://app.fmo.qzz.io "website") |
 | **[`Wear for AnkiDroid`](https://github.com/nikosavola/Wear-for-AnkiDroid "link")** | [⌚️ Android Wear](#android-wear) | 2026-12-02 | [`[playstore]`](https://play.google.com/store/apps/details?id=fi.nikosavola.wearforankidroid "playstore") |
 | **[`KashCake`](https://github.com/OneKashLabs/KashCake "link")** | [📅 Calendars](#calendars) | 2026-12-01 | [`[website]`](https://kashcake.onekash.org "website") |
 | **[`KashPass`](https://github.com/OneKashLabs/KashPass "link")** | [🔑 Password Managers](#password-managers) | 2026-12-01 | [`[website]`](https://kashpass.onekash.org "website") |
@@ -57,7 +58,6 @@
 | **[`Sunlith`](https://github.com/SunSinD/Sunlith "link")** | [📅 Calendars](#calendars) | 2026-11-19 |  |
 | **[`USB Relay`](https://github.com/enesoglu/android-usb-reverse-tethering "link")** | [🛠 Utilities](#utilities) | 2026-11-16 | [`[website]`](https://enesoglu.github.io/android-usb-reverse-tethering/ "website") |
 | **[`Armbat`](https://github.com/dima-xd/armbat "link")** | [🕹 Emulators](#emulators) | 2026-11-14 | [`[website]`](https://armbat-web.vercel.app/ "website") |
-| **[`Quire`](https://github.com/vitofico/quire "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-11-10 | [`[f-droid]`](https://f-droid.org/packages/io.theficos.quire "f-droid") |
 
 ## App Status
 | Status | Meaning |
@@ -461,6 +461,7 @@
 | **[`Droided Media Tank`](https://github.com/vikingbrain/droidedmediatank "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | A remote control app for Networked Media Tank (NMT) streamers. | 7 | ![last commit](https://img.shields.io/github/last-commit/vikingbrain/droidedmediatank) |  |
 | **[`Easemic`](https://github.com/dirtyfancy/easemic "link")** |  | A native Android comic and manga reader built with Kotlin and Jetpack Compose that supports local CBZ/ZIP archives, self-hosted OPDS catalogs (Komga, Kavita), and client-side encrypted cloud storage streaming and backup across Cloudflare R2, WebDAV, Google Drive, and OneDrive. | ![Stars](https://badgen.net/github/stars/dirtyfancy/easemic) | ![last commit](https://img.shields.io/github/last-commit/dirtyfancy/easemic) | [`[website]`](https://easemic.com "website") |
 | **[`Easy Sound Recorder`](https://github.com/dkim0419/SoundRecorder "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | A simple sound recording app with a Material Design interface. | 1,500 | ![last commit](https://img.shields.io/github/last-commit/dkim0419/SoundRecorder) |  |
+| **[`Fana Cumik`](https://github.com/MasFana/FanaCumik-App "link")** |  | Open-source manga and webtoon reader for Android, Desktop and Web built with Compose Multiplatform. Browse a source catalog, read long-strip webtoon chapters in tiled HD, switch between paged RTL and LTR modes, save chapters offline, and resume from compacted per-manga reading history. | ![Stars](https://badgen.net/github/stars/MasFana/FanaCumik-App) | ![last commit](https://img.shields.io/github/last-commit/MasFana/FanaCumik-App) | [`[website]`](https://app.fmo.qzz.io "website") |
 | **[`GEM`](https://github.com/SubstanceMobile/GEM "link")** | ![archived](https://img.shields.io/badge/status-archived-inactive) | A music player for Android with a stunning Material Design UI. (Archived) | 272 | ![last commit](https://img.shields.io/github/last-commit/SubstanceMobile/GEM) |  |
 | **[`Jellyfin`](https://github.com/jellyfin/jellyfin-android "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | The official Android client for the Jellyfin media server. | 2,770 | ![last commit](https://img.shields.io/github/last-commit/jellyfin/jellyfin-android) | [`[playstore]`](https://play.google.com/store/apps/details?id=org.jellyfin.mobile "playstore") |
 | **[`Just (Video) Player`](https://github.com/moneytoo/Player "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | A simple and lightweight, yet polished and powerful Android video player based on ExoPlayer, compatible with Android 5+ and Android TV. | 2,702 | ![last commit](https://img.shields.io/github/last-commit/moneytoo/Player) | [`[f-droid]`](https://f-droid.org/packages/com.brouken.player/ "f-droid") [`[playstore]`](https://play.google.com/store/apps/details?id=com.brouken.player "playstore") |

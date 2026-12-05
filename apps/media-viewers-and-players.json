@@ -31,6 +31,13 @@
             "website": "https://easemic.com"
         },
         {
+            "source": "https://github.com/MasFana/FanaCumik-App",
+            "added": "2026-12-05",
+            "name": "Fana Cumik",
+            "description": "Open-source manga and webtoon reader for Android, Desktop and Web built with Compose Multiplatform. Browse a source catalog, read long-strip webtoon chapters in tiled HD, switch between paged RTL and LTR modes, save chapters offline, and resume from compacted per-manga reading history.",
+            "website": "https://app.fmo.qzz.io"
+        },
+        {
             "name": "Librera Reader",
             "description": "An e-book reader for Android devices; it supports the following formats: PDF, EPUB, EPUB3, MOBI, DjVu, FB2, TXT, RTF, AZW, AZW3, HTML, CBZ, CBR, DOC, DOCX, and OPDS Catalogs.",
             "source": "https://github.com/foobnix/LibreraReader",
