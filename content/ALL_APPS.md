@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`Fern`](https://github.com/wized2/Fern "link")** | [⚙ System Info](#system-info) | 2026-12-07 | [`[website]`](https://get-fern.vercel.app "website") |
 | **[`Wear for AnkiDroid`](https://github.com/nikosavola/Wear-for-AnkiDroid "link")** | [⌚️ Android Wear](#android-wear) | 2026-12-02 | [`[playstore]`](https://play.google.com/store/apps/details?id=fi.nikosavola.wearforankidroid "playstore") |
 | **[`KashCake`](https://github.com/OneKashLabs/KashCake "link")** | [📅 Calendars](#calendars) | 2026-12-01 | [`[website]`](https://kashcake.onekash.org "website") |
 | **[`KashPass`](https://github.com/OneKashLabs/KashPass "link")** | [🔑 Password Managers](#password-managers) | 2026-12-01 | [`[website]`](https://kashpass.onekash.org "website") |
@@ -57,7 +58,6 @@
 | **[`Sunlith`](https://github.com/SunSinD/Sunlith "link")** | [📅 Calendars](#calendars) | 2026-11-19 |  |
 | **[`USB Relay`](https://github.com/enesoglu/android-usb-reverse-tethering "link")** | [🛠 Utilities](#utilities) | 2026-11-16 | [`[website]`](https://enesoglu.github.io/android-usb-reverse-tethering/ "website") |
 | **[`Armbat`](https://github.com/dima-xd/armbat "link")** | [🕹 Emulators](#emulators) | 2026-11-14 | [`[website]`](https://armbat-web.vercel.app/ "website") |
-| **[`Quire`](https://github.com/vitofico/quire "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-11-10 | [`[f-droid]`](https://f-droid.org/packages/io.theficos.quire "f-droid") |
 
 ## App Status
 | Status | Meaning |
@@ -770,6 +770,7 @@
 | App | Status | Description | Stars | Last commit | Links |
 |-----|--------|-------------|-------|-------------|-------|
 | **[`CPU Info`](https://github.com/kamgurgul/cpu-info "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | Provides main information about hardware and software of your device: CPU and GPU specification, RAM and storage state, display metrics, sensors data and much more. | 1,070 | ![last commit](https://img.shields.io/github/last-commit/kamgurgul/cpu-info) | [`[f-droid]`](https://f-droid.org/packages/com.kgurgul.cpuinfo "f-droid") [`[playstore]`](https://play.google.com/store/apps/details?id=com.kgurgul.cpuinfo "playstore") |
+| **[`Fern`](https://github.com/wized2/Fern "link")** |  | Offline Material You system monitor: CPU, RAM, battery, thermals, network, storage, per-app stats, trends and widgets. Optional Shizuku/root. No ads or tracking. | ![Stars](https://badgen.net/github/stars/wized2/Fern) | ![last commit](https://img.shields.io/github/last-commit/wized2/Fern) | [`[website]`](https://get-fern.vercel.app "website") |
 
 [**`^ back to top ^`**](#title)
 
