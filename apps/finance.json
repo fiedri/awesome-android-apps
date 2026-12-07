@@ -1,6 +1,6 @@
 {
     "title": "Finance",
-    "emoji": "\ud83d\udcb0",
+    "emoji": "💰",
     "apps": [
         {
             "name": "BeeCount",
@@ -74,6 +74,12 @@
             "description": "An app that randomly selects a stock from the 3 major U.S. indexes.",
             "source": "https://github.com/WillWcchan/Simple-Random-Stock",
             "added": "2026-09-16"
+        },
+        {
+            "name": "WalletQ",
+            "description": "A free, open-source Android personal finance app with multi-currency accounts, income and expense tracking, transfers, budgets, financial reports, and encrypted local backups. Built with Kotlin and Jetpack Compose; offline-first and privacy-focused.",
+            "source": "https://github.com/Dr-SuBZeRo/WalletQ",
+            "added": "2026-12-07"
         }
     ]
 }
