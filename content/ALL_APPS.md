@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`textbee`](https://github.com/textbee/textbee "link")** | [📨 Messaging](#messaging) | 2026-12-07 | [`[website]`](https://textbee.dev "website") |
 | **[`Wear for AnkiDroid`](https://github.com/nikosavola/Wear-for-AnkiDroid "link")** | [⌚️ Android Wear](#android-wear) | 2026-12-02 | [`[playstore]`](https://play.google.com/store/apps/details?id=fi.nikosavola.wearforankidroid "playstore") |
 | **[`KashCake`](https://github.com/OneKashLabs/KashCake "link")** | [📅 Calendars](#calendars) | 2026-12-01 | [`[website]`](https://kashcake.onekash.org "website") |
 | **[`KashPass`](https://github.com/OneKashLabs/KashPass "link")** | [🔑 Password Managers](#password-managers) | 2026-12-01 | [`[website]`](https://kashpass.onekash.org "website") |
@@ -57,7 +58,6 @@
 | **[`Sunlith`](https://github.com/SunSinD/Sunlith "link")** | [📅 Calendars](#calendars) | 2026-11-19 |  |
 | **[`USB Relay`](https://github.com/enesoglu/android-usb-reverse-tethering "link")** | [🛠 Utilities](#utilities) | 2026-11-16 | [`[website]`](https://enesoglu.github.io/android-usb-reverse-tethering/ "website") |
 | **[`Armbat`](https://github.com/dima-xd/armbat "link")** | [🕹 Emulators](#emulators) | 2026-11-14 | [`[website]`](https://armbat-web.vercel.app/ "website") |
-| **[`Quire`](https://github.com/vitofico/quire "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-11-10 | [`[f-droid]`](https://f-droid.org/packages/io.theficos.quire "f-droid") |
 
 ## App Status
 | Status | Meaning |
@@ -536,6 +536,7 @@
 | **[`SMS Resend`](https://github.com/Stmol/sms-to-telegram-android-app "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | Android app that forwards incoming SMS messages to a Telegram chat through the Telegram Bot API. No bot server required. | 1 | ![last commit](https://img.shields.io/github/last-commit/Stmol/sms-to-telegram-android-app) |  |
 | **[`TeamTalk (mogujie)`](https://github.com/mogutt/TTAndroidClient "link")** | ![license_not_detected](https://img.shields.io/badge/status-license_not_detected-lightgrey) | The official Android client for the mogutt TeamTalk service. (Archived) | 736 | ![last commit](https://img.shields.io/github/last-commit/mogutt/TTAndroidClient) |  |
 | **[`Telegram`](https://github.com/DrKLO/Telegram "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | The official, open-source Android client for the Telegram messaging service. | 29,892 | ![last commit](https://img.shields.io/github/last-commit/DrKLO/Telegram) | [`[playstore]`](https://play.google.com/store/apps/details?id=org.telegram.messenger "playstore") |
+| **[`textbee`](https://github.com/textbee/textbee "link")** |  | Turns your Android phone into an SMS gateway. Send and receive SMS from your own apps through a REST API, with webhooks for incoming messages, bulk sending and a web dashboard. The server is open source and can be self-hosted. | ![Stars](https://badgen.net/github/stars/textbee/textbee) | ![last commit](https://img.shields.io/github/last-commit/textbee/textbee) | [`[website]`](https://textbee.dev "website") |
 | **[`Tint Browser`](https://github.com/Anasthase/TintBrowser "link")** | ![license_not_detected](https://img.shields.io/badge/status-license_not_detected-lightgrey) | A lightweight, open-source web browser for Android 4.0 and above. | 223 | ![last commit](https://img.shields.io/github/last-commit/Anasthase/TintBrowser) |  |
 | **[`Tutanota`](https://github.com/tutao/tutanota "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | An end-to-end encrypted email client focused on security and privacy. | 7,922 | ![last commit](https://img.shields.io/github/last-commit/tutao/tutanota) | [`[playstore]`](https://play.google.com/store/apps/details?id=de.tutao.tutanota "playstore") |
 | **[`Ulangi`](https://github.com/subconcept-labs/ulangi "link")** | ![archived](https://img.shields.io/badge/status-archived-inactive) | A language learning app that uses spaced repetition and other popular methods. | 455 | ![last commit](https://img.shields.io/github/last-commit/subconcept-labs/ulangi) |  |
