@@ -3,6 +3,13 @@
     "emoji": "\ud83d\udcbb",
     "apps": [
         {
+            "source": "https://github.com/localhost-server/brocode-linux",
+            "added": "2026-12-08",
+            "name": "BroCode Linux",
+            "description": "Self-contained Ubuntu 24.04.5 LTS ARM64 Linux terminal for Android as a standalone APK with zero root, Vulkan 1.3 GPU compute, native Android audio bridge, dynamic sensors and Camera2 CLI, Wi-Fi SSH tab mirroring, persistent disconnect-safe tabs, and a 13-tool MCP plugin for AI coding agents.",
+            "website": "https://localhost-server.github.io/brocode-linux/"
+        },
+        {
             "name": "DSH Mobile",
             "description": "Native Android client for DeepSeek Harness: the AI agent keeps running on your own computer, and the phone controls it. Browse chats of all projects, send tasks with photos and files, follow live replies, steer the agent and answer its questions. QR pairing over Wi-Fi or Tailscale, no cloud, no Google services.",
             "source": "https://github.com/pavel-logachev/dsh-mobile",

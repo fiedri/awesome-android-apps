@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`BroCode Linux`](https://github.com/localhost-server/brocode-linux "link")** | [💻 Programming](#programming) | 2026-12-08 | [`[website]`](https://localhost-server.github.io/brocode-linux/ "website") |
 | **[`Wear for AnkiDroid`](https://github.com/nikosavola/Wear-for-AnkiDroid "link")** | [⌚️ Android Wear](#android-wear) | 2026-12-02 | [`[playstore]`](https://play.google.com/store/apps/details?id=fi.nikosavola.wearforankidroid "playstore") |
 | **[`KashCake`](https://github.com/OneKashLabs/KashCake "link")** | [📅 Calendars](#calendars) | 2026-12-01 | [`[website]`](https://kashcake.onekash.org "website") |
 | **[`KashPass`](https://github.com/OneKashLabs/KashPass "link")** | [🔑 Password Managers](#password-managers) | 2026-12-01 | [`[website]`](https://kashpass.onekash.org "website") |
@@ -57,7 +58,6 @@
 | **[`Sunlith`](https://github.com/SunSinD/Sunlith "link")** | [📅 Calendars](#calendars) | 2026-11-19 |  |
 | **[`USB Relay`](https://github.com/enesoglu/android-usb-reverse-tethering "link")** | [🛠 Utilities](#utilities) | 2026-11-16 | [`[website]`](https://enesoglu.github.io/android-usb-reverse-tethering/ "website") |
 | **[`Armbat`](https://github.com/dima-xd/armbat "link")** | [🕹 Emulators](#emulators) | 2026-11-14 | [`[website]`](https://armbat-web.vercel.app/ "website") |
-| **[`Quire`](https://github.com/vitofico/quire "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-11-10 | [`[f-droid]`](https://f-droid.org/packages/io.theficos.quire "f-droid") |
 
 ## App Status
 | Status | Meaning |
@@ -671,6 +671,7 @@
 
 | App | Status | Description | Stars | Last commit | Links |
 |-----|--------|-------------|-------|-------------|-------|
+| **[`BroCode Linux`](https://github.com/localhost-server/brocode-linux "link")** |  | Self-contained Ubuntu 24.04.5 LTS ARM64 Linux terminal for Android as a standalone APK with zero root, Vulkan 1.3 GPU compute, native Android audio bridge, dynamic sensors and Camera2 CLI, Wi-Fi SSH tab mirroring, persistent disconnect-safe tabs, and a 13-tool MCP plugin for AI coding agents. | ![Stars](https://badgen.net/github/stars/localhost-server/brocode-linux) | ![last commit](https://img.shields.io/github/last-commit/localhost-server/brocode-linux) | [`[website]`](https://localhost-server.github.io/brocode-linux/ "website") |
 | **[`DSH Mobile`](https://github.com/pavel-logachev/dsh-mobile "link")** |  | Native Android client for DeepSeek Harness: the AI agent keeps running on your own computer, and the phone controls it. Browse chats of all projects, send tasks with photos and files, follow live replies, steer the agent and answer its questions. QR pairing over Wi-Fi or Tailscale, no cloud, no Google services. | ![Stars](https://badgen.net/github/stars/pavel-logachev/dsh-mobile) | ![last commit](https://img.shields.io/github/last-commit/pavel-logachev/dsh-mobile) |  |
 | **[`Termux`](https://github.com/termux/termux-app "link")** | ![no_open_code](https://img.shields.io/badge/status-no_open_code-orange) | An Android terminal emulator and Linux environment app that works directly with no rooting or setup required. A minimal base system is installed automatically - additional packages are available using the APT package manager. | 61,009 | ![last commit](https://img.shields.io/github/last-commit/termux/termux-app) | [`[f-droid]`](https://f-droid.org/packages/com.termux "f-droid") [`[playstore]`](https://play.google.com/store/apps/details?id=com.termux "playstore") [`[website]`](https://termux.com "website") |
 
