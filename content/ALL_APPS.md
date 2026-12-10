@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`Fern`](https://github.com/wized2/Fern "link")** | [⚙ System Info](#system-info) | 2026-12-07 | [`[website]`](https://get-fern.vercel.app "website") |
 | **[`Fana Cumik`](https://github.com/MasFana/FanaCumik-App "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-12-05 | [`[website]`](https://app.fmo.qzz.io "website") |
 | **[`UMBRA`](https://github.com/krishkumarcodes/UMBRA-Secret-Gallery "link")** | [🔐 Security and Privacy](#security-and-privacy) | 2026-12-04 |  |
 | **[`Maglev`](https://github.com/Kaos599/Maglev "link")** | [🧰 Tools](#tools) | 2026-12-03 | [`[website]`](https://harshdayal.dev/maglev "website") |
@@ -777,6 +778,7 @@
 | App | Status | Description | Stars | Last commit | Links |
 |-----|--------|-------------|-------|-------------|-------|
 | **[`CPU Info`](https://github.com/kamgurgul/cpu-info "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | Provides main information about hardware and software of your device: CPU and GPU specification, RAM and storage state, display metrics, sensors data and much more. | 1,070 | ![last commit](https://img.shields.io/github/last-commit/kamgurgul/cpu-info) | [`[f-droid]`](https://f-droid.org/packages/com.kgurgul.cpuinfo "f-droid") [`[playstore]`](https://play.google.com/store/apps/details?id=com.kgurgul.cpuinfo "playstore") |
+| **[`Fern`](https://github.com/wized2/Fern "link")** |  | Offline Material You system monitor: CPU, RAM, battery, thermals, network, storage, per-app stats, trends and widgets. Optional Shizuku/root. No ads or tracking. | ![Stars](https://badgen.net/github/stars/wized2/Fern) | ![last commit](https://img.shields.io/github/last-commit/wized2/Fern) | [`[website]`](https://get-fern.vercel.app "website") |
 
 [**`^ back to top ^`**](#title)
 
