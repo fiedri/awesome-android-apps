@@ -456,6 +456,13 @@
             "name": "Waifu Deck",
             "description": "A free, open-source (AGPL-3.0) Android anime art collection app that unifies 10 image boards into one deduplicated swipe deck, saves full-resolution originals locally, and optionally syncs to your own encrypted cloud storage across Cloudflare R2, Bunny, Backblaze B2, S3, WebDAV, Google Drive, and OneDrive.",
             "website": "https://waifudeck.app"
+        },
+        {
+            "name": "ZeroLog Music",
+            "description": "Native Rust music player for Android 16 (MIT, no telemetry), supporting offline local FLAC, MP3, AAC, OGG, and WAV playback via Symphonia with a 10-band equalizer, SQLite FTS5 library search, internet radio, and optional OpenSubsonic, Jellyfin, and Plex servers.",
+            "source": "https://github.com/ZerologCH/native-music-player",
+            "added": "2026-12-10",
+            "website": "https://zerolog.ch/music-player/"
         }
     ]
 }

@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`ZeroLog Music`](https://github.com/ZerologCH/native-music-player "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-12-10 | [`[website]`](https://zerolog.ch/music-player/ "website") |
 | **[`BroCode Linux`](https://github.com/localhost-server/brocode-linux "link")** | [💻 Programming](#programming) | 2026-12-08 | [`[website]`](https://localhost-server.github.io/brocode-linux/ "website") |
 | **[`textbee`](https://github.com/textbee/textbee "link")** | [📨 Messaging](#messaging) | 2026-12-07 | [`[website]`](https://textbee.dev "website") |
 | **[`Fern`](https://github.com/wized2/Fern "link")** | [⚙ System Info](#system-info) | 2026-12-07 | [`[website]`](https://get-fern.vercel.app "website") |
@@ -519,6 +520,7 @@
 | **[`VLC for Android`](https://github.com/videolan/vlc-android "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | The official port of the versatile, open-source VLC media player. | 4,002 | ![last commit](https://img.shields.io/github/last-commit/videolan/vlc-android) | [`[playstore]`](https://play.google.com/store/apps/details?id=org.videolan.vlc "playstore") |
 | **[`Waifu Deck`](https://github.com/fancydirty/waifu-deck "link")** |  | A free, open-source (AGPL-3.0) Android anime art collection app that unifies 10 image boards into one deduplicated swipe deck, saves full-resolution originals locally, and optionally syncs to your own encrypted cloud storage across Cloudflare R2, Bunny, Backblaze B2, S3, WebDAV, Google Drive, and OneDrive. | ![Stars](https://badgen.net/github/stars/fancydirty/waifu-deck) | ![last commit](https://img.shields.io/github/last-commit/fancydirty/waifu-deck) | [`[website]`](https://waifudeck.app "website") |
 | **[`XimalayaKotlin`](https://github.com/gs666/XimalayaKotlin "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | An unofficial client for Ximalaya FM written entirely in Kotlin. (Archived) | 181 | ![last commit](https://img.shields.io/github/last-commit/gs666/XimalayaKotlin) |  |
+| **[`ZeroLog Music`](https://github.com/ZerologCH/native-music-player "link")** |  | Native Rust music player for Android 16 (MIT, no telemetry), supporting offline local FLAC, MP3, AAC, OGG, and WAV playback via Symphonia with a 10-band equalizer, SQLite FTS5 library search, internet radio, and optional OpenSubsonic, Jellyfin, and Plex servers. | ![Stars](https://badgen.net/github/stars/ZerologCH/native-music-player) | ![last commit](https://img.shields.io/github/last-commit/ZerologCH/native-music-player) | [`[website]`](https://zerolog.ch/music-player/ "website") |
 
 [**`^ back to top ^`**](#title)
 
