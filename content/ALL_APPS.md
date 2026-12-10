@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`ZeroLog Music`](https://github.com/ZerologCH/native-music-player "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-12-10 | [`[website]`](https://zerolog.ch/music-player/ "website") |
 | **[`Wear for AnkiDroid`](https://github.com/nikosavola/Wear-for-AnkiDroid "link")** | [⌚️ Android Wear](#android-wear) | 2026-12-02 | [`[playstore]`](https://play.google.com/store/apps/details?id=fi.nikosavola.wearforankidroid "playstore") |
 | **[`KashCake`](https://github.com/OneKashLabs/KashCake "link")** | [📅 Calendars](#calendars) | 2026-12-01 | [`[website]`](https://kashcake.onekash.org "website") |
 | **[`KashPass`](https://github.com/OneKashLabs/KashPass "link")** | [🔑 Password Managers](#password-managers) | 2026-12-01 | [`[website]`](https://kashpass.onekash.org "website") |
@@ -57,7 +58,6 @@
 | **[`Sunlith`](https://github.com/SunSinD/Sunlith "link")** | [📅 Calendars](#calendars) | 2026-11-19 |  |
 | **[`USB Relay`](https://github.com/enesoglu/android-usb-reverse-tethering "link")** | [🛠 Utilities](#utilities) | 2026-11-16 | [`[website]`](https://enesoglu.github.io/android-usb-reverse-tethering/ "website") |
 | **[`Armbat`](https://github.com/dima-xd/armbat "link")** | [🕹 Emulators](#emulators) | 2026-11-14 | [`[website]`](https://armbat-web.vercel.app/ "website") |
-| **[`Quire`](https://github.com/vitofico/quire "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-11-10 | [`[f-droid]`](https://f-droid.org/packages/io.theficos.quire "f-droid") |
 
 ## App Status
 | Status | Meaning |
@@ -509,6 +509,7 @@
 | **[`VLC for Android`](https://github.com/videolan/vlc-android "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | The official port of the versatile, open-source VLC media player. | 4,002 | ![last commit](https://img.shields.io/github/last-commit/videolan/vlc-android) | [`[playstore]`](https://play.google.com/store/apps/details?id=org.videolan.vlc "playstore") |
 | **[`Waifu Deck`](https://github.com/fancydirty/waifu-deck "link")** |  | A free, open-source (AGPL-3.0) Android anime art collection app that unifies 10 image boards into one deduplicated swipe deck, saves full-resolution originals locally, and optionally syncs to your own encrypted cloud storage across Cloudflare R2, Bunny, Backblaze B2, S3, WebDAV, Google Drive, and OneDrive. | ![Stars](https://badgen.net/github/stars/fancydirty/waifu-deck) | ![last commit](https://img.shields.io/github/last-commit/fancydirty/waifu-deck) | [`[website]`](https://waifudeck.app "website") |
 | **[`XimalayaKotlin`](https://github.com/gs666/XimalayaKotlin "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | An unofficial client for Ximalaya FM written entirely in Kotlin. (Archived) | 181 | ![last commit](https://img.shields.io/github/last-commit/gs666/XimalayaKotlin) |  |
+| **[`ZeroLog Music`](https://github.com/ZerologCH/native-music-player "link")** |  | Native Rust music player for Android 16 (MIT, no telemetry), supporting offline local FLAC, MP3, AAC, OGG, and WAV playback via Symphonia with a 10-band equalizer, SQLite FTS5 library search, internet radio, and optional OpenSubsonic, Jellyfin, and Plex servers. | ![Stars](https://badgen.net/github/stars/ZerologCH/native-music-player) | ![last commit](https://img.shields.io/github/last-commit/ZerologCH/native-music-player) | [`[website]`](https://zerolog.ch/music-player/ "website") |
 
 [**`^ back to top ^`**](#title)
 
