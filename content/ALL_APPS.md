@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`PillLog`](https://github.com/inchigor/PillLog "link")** | [🏥 Health & Fitness](#health-fitness) | 2026-12-03 |  |
 | **[`Wear for AnkiDroid`](https://github.com/nikosavola/Wear-for-AnkiDroid "link")** | [⌚️ Android Wear](#android-wear) | 2026-12-02 | [`[playstore]`](https://play.google.com/store/apps/details?id=fi.nikosavola.wearforankidroid "playstore") |
 | **[`KashCake`](https://github.com/OneKashLabs/KashCake "link")** | [📅 Calendars](#calendars) | 2026-12-01 | [`[website]`](https://kashcake.onekash.org "website") |
 | **[`KashPass`](https://github.com/OneKashLabs/KashPass "link")** | [🔑 Password Managers](#password-managers) | 2026-12-01 | [`[website]`](https://kashpass.onekash.org "website") |
@@ -57,7 +58,6 @@
 | **[`Sunlith`](https://github.com/SunSinD/Sunlith "link")** | [📅 Calendars](#calendars) | 2026-11-19 |  |
 | **[`USB Relay`](https://github.com/enesoglu/android-usb-reverse-tethering "link")** | [🛠 Utilities](#utilities) | 2026-11-16 | [`[website]`](https://enesoglu.github.io/android-usb-reverse-tethering/ "website") |
 | **[`Armbat`](https://github.com/dima-xd/armbat "link")** | [🕹 Emulators](#emulators) | 2026-11-14 | [`[website]`](https://armbat-web.vercel.app/ "website") |
-| **[`Quire`](https://github.com/vitofico/quire "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-11-10 | [`[f-droid]`](https://f-droid.org/packages/io.theficos.quire "f-droid") |
 
 ## App Status
 | Status | Meaning |
@@ -326,6 +326,7 @@
 | **[`OpenHearing`](https://github.com/HMAKT99/OpenHearing "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | Checks your hearing, builds a personal per-ear sound profile, and amplifies quiet sound in real time on any earbuds. | 16 | ![last commit](https://img.shields.io/github/last-commit/HMAKT99/OpenHearing) |  |
 | **[`OpenTracks`](https://github.com/OpenTracksApp/OpenTracks "link")** | ![archived](https://img.shields.io/badge/status-archived-inactive) | A privacy-focused sport tracking app that records GPS-based workouts without any data leaving your device. | 1,400 | ![last commit](https://img.shields.io/github/last-commit/OpenTracksApp/OpenTracks) |  |
 | **[`Pedometer`](https://github.com/j4velin/Pedometer "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | A lightweight pedometer app that uses the hardware step-sensor. | 1,428 | ![last commit](https://img.shields.io/github/last-commit/j4velin/Pedometer) |  |
+| **[`PillLog`](https://github.com/inchigor/PillLog "link")** |  | Offline medication diary and pill reminder with grouped notifications, intake history, fractional stock tracking, PDF/CSV export, and encrypted local backups. No INTERNET permission, ads, trackers, accounts, or subscriptions. | ![Stars](https://badgen.net/github/stars/inchigor/PillLog) | ![last commit](https://img.shields.io/github/last-commit/inchigor/PillLog) |  |
 | **[`RunnerUp`](https://github.com/jonasoreland/runnerup "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | An open-source run tracker for tracking fitness activities. | 953 | ![last commit](https://img.shields.io/github/last-commit/jonasoreland/runnerup) | [`[playstore]`](https://play.google.com/store/apps/details?id=org.runnerup "playstore") |
 | **[`SoulSync`](https://github.com/Antimatter543/mood-tracker "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | A free mood tracker that stores everything on-device in SQLite, with no account, ads, or subscription. | 2 | ![last commit](https://img.shields.io/github/last-commit/Antimatter543/mood-tracker) | [`[playstore]`](https://play.google.com/store/apps/details?id=com.raeduslabs.soulsyncapp "playstore") |
 | **[`TooClose`](https://github.com/monarchsofchaos004-gif/tooclose "link")** |  | Covers the screen when a child holds the phone or tablet too close, similar to iPhone Screen Distance. Uses the front camera and Android's built-in face detector entirely on the device, with no internet permission. | ![Stars](https://badgen.net/github/stars/monarchsofchaos004-gif/tooclose) | ![last commit](https://img.shields.io/github/last-commit/monarchsofchaos004-gif/tooclose) |  |
