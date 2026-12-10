@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`BroCode Linux`](https://github.com/localhost-server/brocode-linux "link")** | [💻 Programming](#programming) | 2026-12-08 | [`[website]`](https://localhost-server.github.io/brocode-linux/ "website") |
 | **[`textbee`](https://github.com/textbee/textbee "link")** | [📨 Messaging](#messaging) | 2026-12-07 | [`[website]`](https://textbee.dev "website") |
 | **[`Fern`](https://github.com/wized2/Fern "link")** | [⚙ System Info](#system-info) | 2026-12-07 | [`[website]`](https://get-fern.vercel.app "website") |
 | **[`Fana Cumik`](https://github.com/MasFana/FanaCumik-App "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-12-05 | [`[website]`](https://app.fmo.qzz.io "website") |
@@ -681,6 +682,7 @@
 
 | App | Status | Description | Stars | Last commit | Links |
 |-----|--------|-------------|-------|-------------|-------|
+| **[`BroCode Linux`](https://github.com/localhost-server/brocode-linux "link")** |  | Self-contained Ubuntu 24.04.5 LTS ARM64 Linux terminal for Android as a standalone APK with zero root, Vulkan 1.3 GPU compute, native Android audio bridge, dynamic sensors and Camera2 CLI, Wi-Fi SSH tab mirroring, persistent disconnect-safe tabs, and a 13-tool MCP plugin for AI coding agents. | ![Stars](https://badgen.net/github/stars/localhost-server/brocode-linux) | ![last commit](https://img.shields.io/github/last-commit/localhost-server/brocode-linux) | [`[website]`](https://localhost-server.github.io/brocode-linux/ "website") |
 | **[`DSH Mobile`](https://github.com/pavel-logachev/dsh-mobile "link")** |  | Native Android client for DeepSeek Harness: the AI agent keeps running on your own computer, and the phone controls it. Browse chats of all projects, send tasks with photos and files, follow live replies, steer the agent and answer its questions. QR pairing over Wi-Fi or Tailscale, no cloud, no Google services. | ![Stars](https://badgen.net/github/stars/pavel-logachev/dsh-mobile) | ![last commit](https://img.shields.io/github/last-commit/pavel-logachev/dsh-mobile) |  |
 | **[`Termux`](https://github.com/termux/termux-app "link")** | ![no_open_code](https://img.shields.io/badge/status-no_open_code-orange) | An Android terminal emulator and Linux environment app that works directly with no rooting or setup required. A minimal base system is installed automatically - additional packages are available using the APT package manager. | 61,009 | ![last commit](https://img.shields.io/github/last-commit/termux/termux-app) | [`[f-droid]`](https://f-droid.org/packages/com.termux "f-droid") [`[playstore]`](https://play.google.com/store/apps/details?id=com.termux "playstore") [`[website]`](https://termux.com "website") |
 
