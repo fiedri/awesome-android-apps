@@ -269,6 +269,7 @@
 | **[`Money Manager Ex`](https://github.com/moneymanagerex/android-money-manager-ex "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | The official Android port of the popular desktop app Money Manager Ex. | 712 | ![last commit](https://img.shields.io/github/last-commit/moneymanagerex/android-money-manager-ex) |  |
 | **[`Simple Random Stock`](https://github.com/WillWcchan/Simple-Random-Stock "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | An app that randomly selects a stock from the 3 major U.S. indexes. | 7 | ![last commit](https://img.shields.io/github/last-commit/WillWcchan/Simple-Random-Stock) |  |
 
+| **[`WalletQ`](https://github.com/Dr-SuBZeRo/WalletQ "link")** |  | A free, open-source Android personal finance app with multi-currency accounts, income and expense tracking, transfers, budgets, financial reports, and encrypted local backups. Built with Kotlin and Jetpack Compose; offline-first and privacy-focused. | ![Stars](https://badgen.net/github/stars/Dr-SuBZeRo/WalletQ) | ![last commit](https://img.shields.io/github/last-commit/Dr-SuBZeRo/WalletQ) |  |
 [**`^ back to top ^`**](#title)
 
 <a id="games"></a>
