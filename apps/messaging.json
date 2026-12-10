@@ -117,6 +117,13 @@
             "playstore": "https://play.google.com/store/apps/details?id=org.telegram.messenger"
         },
         {
+            "name": "textbee",
+            "description": "Turns your Android phone into an SMS gateway. Send and receive SMS from your own apps through a REST API, with webhooks for incoming messages, bulk sending and a web dashboard. The server is open source and can be self-hosted.",
+            "source": "https://github.com/textbee/textbee",
+            "added": "2026-12-07",
+            "website": "https://textbee.dev"
+        },
+        {
             "name": "Tint Browser",
             "description": "A lightweight, open-source web browser for Android 4.0 and above.",
             "source": "https://github.com/Anasthase/TintBrowser",
