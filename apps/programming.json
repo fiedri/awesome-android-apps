@@ -3,6 +3,13 @@
     "emoji": "\ud83d\udcbb",
     "apps": [
         {
+            "source": "https://github.com/yuga-hashimoto/and-code",
+            "added": "2026-12-12",
+            "name": "AndCode",
+            "description": "Open-source Android client for running AI coding agents (OpenCode, Claude Code, Codex, and Antigravity) directly on-device or connecting to remote servers. Includes a built-in Linux runtime with no root required, interactive terminal, workspace file explorer and code editor, Git diff viewer, MCP support, and voice input.",
+            "fdroid": "https://f-droid.org/packages/com.yugahashimoto.andcode/"
+        },
+        {
             "source": "https://github.com/localhost-server/brocode-linux",
             "added": "2026-12-08",
             "name": "BroCode Linux",
