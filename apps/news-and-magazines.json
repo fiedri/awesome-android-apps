@@ -70,6 +70,13 @@
             "added": "2026-09-16"
         },
         {
+            "source": "https://github.com/lyosu/hortay-android",
+            "added": "2026-12-11",
+            "name": "Hortay",
+            "description": "Reader for Telegram channels: every channel you follow shows up in one chronological feed with a marker where you stopped. Talks to Telegram directly through TDLib, can read public channels without an account, folds reposts and bursts of posts, and has no ads or analytics.",
+            "playstore": "https://play.google.com/store/apps/details?id=dev.lyo.hortay"
+        },
+        {
             "name": "Hummingbird",
             "description": "A modern client for the anime tracking website Hummingbird.me (now Kitsu).",
             "source": "https://github.com/xiprox/Hummingbird-for-Android",
