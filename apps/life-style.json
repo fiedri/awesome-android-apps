@@ -3,6 +3,12 @@
     "emoji": "\ud83c\udfe0",
     "apps": [
         {
+            "source": "https://github.com/shashanks1011/annapurna",
+            "added": "2026-12-14",
+            "name": "Annapurna",
+            "description": "Offline-first family cookbook, 7-day meal planner, pantry-matched grocery list, and hands-free kitchen assistant with Material 3 Spice Themes."
+        },
+        {
             "name": "Banya",
             "description": "A client for the Douban API with a UI inspired by NetEase Music.",
             "source": "https://github.com/forezp/banya",

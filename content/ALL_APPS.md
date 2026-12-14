@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`Annapurna`](https://github.com/shashanks1011/annapurna "link")** | [🏠 Life Style](#life-style) | 2026-12-14 |  |
 | **[`yoio`](https://github.com/bitchballout/yoio-bot "link")** | [👩‍🔧 Productivity](#productivity) | 2026-12-12 | [`[website]`](https://yoio.is-a.software "website") |
 | **[`AndCode`](https://github.com/yuga-hashimoto/and-code "link")** | [💻 Programming](#programming) | 2026-12-12 | [`[f-droid]`](https://f-droid.org/packages/com.yugahashimoto.andcode/ "f-droid") |
 | **[`Hortay`](https://github.com/lyosu/hortay-android "link")** | [📰 News & Magazines](#news-and-magazines) | 2026-12-11 | [`[playstore]`](https://play.google.com/store/apps/details?id=dev.lyo.hortay "playstore") |
@@ -394,6 +395,7 @@
 
 | App | Status | Description | Stars | Last commit | Links |
 |-----|--------|-------------|-------|-------------|-------|
+| **[`Annapurna`](https://github.com/shashanks1011/annapurna "link")** |  | Offline-first family cookbook, 7-day meal planner, pantry-matched grocery list, and hands-free kitchen assistant with Material 3 Spice Themes. | ![Stars](https://badgen.net/github/stars/shashanks1011/annapurna) | ![last commit](https://img.shields.io/github/last-commit/shashanks1011/annapurna) |  |
 | **[`Banya`](https://github.com/forezp/banya "link")** | ![license_not_detected](https://img.shields.io/badge/status-license_not_detected-lightgrey) | A client for the Douban API with a UI inspired by NetEase Music. | 928 | ![last commit](https://img.shields.io/github/last-commit/forezp/banya) |  |
 | **[`Birday`](https://github.com/m-i-n-a-r/birday "link")** | ![no_open_code](https://img.shields.io/badge/status-no_open_code-orange) | A beautiful and helpful birthday calendar and reminder app. | 1,190 | ![last commit](https://img.shields.io/github/last-commit/m-i-n-a-r/birday) | [`[playstore]`](https://play.google.com/store/apps/details?id=com.minar.birday "playstore") |
 | **[`COVID Diary`](https://github.com/apozas/contactdiary "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | Helps you keep a private log of people you have recently been with. | 45 | ![last commit](https://img.shields.io/github/last-commit/apozas/contactdiary) |  |
