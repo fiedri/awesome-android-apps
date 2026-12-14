@@ -43,11 +43,14 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`Annapurna`](https://github.com/shashanks1011/annapurna "link")** | [🏠 Life Style](#life-style) | 2026-12-14 |  |
 | **[`ZeroLog Music`](https://github.com/ZerologCH/native-music-player "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-12-10 | [`[website]`](https://zerolog.ch/music-player/ "website") |
 | **[`BroCode Linux`](https://github.com/localhost-server/brocode-linux "link")** | [💻 Programming](#programming) | 2026-12-08 | [`[website]`](https://localhost-server.github.io/brocode-linux/ "website") |
-| **[`textbee`](https://github.com/textbee/textbee "link")** | [📨 Messaging](#messaging) | 2026-12-07 | [`[website]`](https://textbee.dev "website") |
 | **[`Fern`](https://github.com/wized2/Fern "link")** | [⚙ System Info](#system-info) | 2026-12-07 | [`[website]`](https://get-fern.vercel.app "website") |
+| **[`textbee`](https://github.com/textbee/textbee "link")** | [📨 Messaging](#messaging) | 2026-12-07 | [`[website]`](https://textbee.dev "website") |
+| **[`WalletQ`](https://github.com/Dr-SuBZeRo/WalletQ "link")** | [💰 Finance](#finance) | 2026-12-07 |  |
 | **[`Fana Cumik`](https://github.com/MasFana/FanaCumik-App "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-12-05 | [`[website]`](https://app.fmo.qzz.io "website") |
+| **[`Mixtape`](https://github.com/emllegrand/mixtape "link")** | [⏯ Media Viewers and Players](#media-viewers-and-players) | 2026-12-04 | [`[website]`](https://mymixtape.app/ "website") |
 | **[`UMBRA`](https://github.com/krishkumarcodes/UMBRA-Secret-Gallery "link")** | [🔐 Security and Privacy](#security-and-privacy) | 2026-12-04 |  |
 | **[`Maglev`](https://github.com/Kaos599/Maglev "link")** | [🧰 Tools](#tools) | 2026-12-03 | [`[website]`](https://harshdayal.dev/maglev "website") |
 | **[`PillLog`](https://github.com/inchigor/PillLog "link")** | [🏥 Health & Fitness](#health-fitness) | 2026-12-03 |  |
@@ -55,16 +58,6 @@
 | **[`KashCake`](https://github.com/OneKashLabs/KashCake "link")** | [📅 Calendars](#calendars) | 2026-12-01 | [`[website]`](https://kashcake.onekash.org "website") |
 | **[`KashPass`](https://github.com/OneKashLabs/KashPass "link")** | [🔑 Password Managers](#password-managers) | 2026-12-01 | [`[website]`](https://kashpass.onekash.org "website") |
 | **[`Mihomet`](https://github.com/mihomet/mihomet "link")** | [🔐 Security and Privacy](#security-and-privacy) | 2026-11-28 | [`[website]`](https://github.com/mihomet/mihomet/releases/latest "website") |
-| **[`Telos Launcher`](https://github.com/koukomin/telos-launcher "link")** | [📱 Launchers](#launchers) | 2026-11-28 | [`[website]`](https://koukomin.github.io/Telos-Launcher/ "website") |
-| **[`Open POS`](https://github.com/onepiece92/openPOS "link")** | [💼 Business](#business) | 2026-11-26 | [`[playstore]`](https://play.google.com/store/apps/details?id=com.brandbuilder.openpos "playstore") [`[website]`](https://onepiece92.github.io/openPOS/ "website") |
-| **[`Daylight`](https://github.com/Jurgler95/daylight "link")** | [🏥 Health & Fitness](#health-fitness) | 2026-11-24 | [`[playstore]`](https://play.google.com/store/apps/details?id=de.behla.daylight "playstore") |
-| **[`LocalSR`](https://github.com/HerRei/local-upscale "link")** | [🧰 Tools](#tools) | 2026-11-22 | [`[website]`](https://herrei.github.io/localsr/ "website") |
-| **[`Compose PCM SFX`](https://github.com/simple-free-apps/compose-pcm-sfx "link")** | [🧰 Tools](#tools) | 2026-11-21 |  |
-| **[`Trayzero`](https://github.com/roman10/trayzero "link")** | [👩‍🔧 Productivity](#productivity) | 2026-11-21 | [`[f-droid]`](https://f-droid.org/packages/app.cleartray/ "f-droid") [`[playstore]`](https://play.google.com/store/apps/details?id=app.cleartray&utm_source=directory&utm_medium=referral&utm_campaign=dir-trayzero&referrer=utm_source%3Ddirectory%26utm_medium%3Dreferral%26utm_campaign%3Ddir-trayzero "playstore") |
-| **[`unbraid`](https://github.com/quiet-crafts/unbraid "link")** | [🔐 Security and Privacy](#security-and-privacy) | 2026-11-20 | [`[website]`](https://unbraid.app "website") |
-| **[`Sunlith`](https://github.com/SunSinD/Sunlith "link")** | [📅 Calendars](#calendars) | 2026-11-19 |  |
-| **[`USB Relay`](https://github.com/enesoglu/android-usb-reverse-tethering "link")** | [🛠 Utilities](#utilities) | 2026-11-16 | [`[website]`](https://enesoglu.github.io/android-usb-reverse-tethering/ "website") |
-| **[`Armbat`](https://github.com/dima-xd/armbat "link")** | [🕹 Emulators](#emulators) | 2026-11-14 | [`[website]`](https://armbat-web.vercel.app/ "website") |
 
 ## App Status
 | Status | Meaning |
@@ -271,8 +264,8 @@
 | **[`Money Manager`](https://github.com/hulkdx/MoneyManager "link")** | ![license_not_detected](https://img.shields.io/badge/status-license_not_detected-lightgrey) | A money manager app built with Kotlin and a CLEAN architecture. | 3 | ![last commit](https://img.shields.io/github/last-commit/hulkdx/MoneyManager) |  |
 | **[`Money Manager Ex`](https://github.com/moneymanagerex/android-money-manager-ex "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | The official Android port of the popular desktop app Money Manager Ex. | 712 | ![last commit](https://img.shields.io/github/last-commit/moneymanagerex/android-money-manager-ex) |  |
 | **[`Simple Random Stock`](https://github.com/WillWcchan/Simple-Random-Stock "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | An app that randomly selects a stock from the 3 major U.S. indexes. | 7 | ![last commit](https://img.shields.io/github/last-commit/WillWcchan/Simple-Random-Stock) |  |
-
 | **[`WalletQ`](https://github.com/Dr-SuBZeRo/WalletQ "link")** |  | A free, open-source Android personal finance app with multi-currency accounts, income and expense tracking, transfers, budgets, financial reports, and encrypted local backups. Built with Kotlin and Jetpack Compose; offline-first and privacy-focused. | ![Stars](https://badgen.net/github/stars/Dr-SuBZeRo/WalletQ) | ![last commit](https://img.shields.io/github/last-commit/Dr-SuBZeRo/WalletQ) |  |
+
 [**`^ back to top ^`**](#title)
 
 <a id="games"></a>
@@ -399,6 +392,7 @@
 
 | App | Status | Description | Stars | Last commit | Links |
 |-----|--------|-------------|-------|-------------|-------|
+| **[`Annapurna`](https://github.com/shashanks1011/annapurna "link")** |  | Offline-first family cookbook, 7-day meal planner, pantry-matched grocery list, and hands-free kitchen assistant with Material 3 Spice Themes. | ![Stars](https://badgen.net/github/stars/shashanks1011/annapurna) | ![last commit](https://img.shields.io/github/last-commit/shashanks1011/annapurna) |  |
 | **[`Banya`](https://github.com/forezp/banya "link")** | ![license_not_detected](https://img.shields.io/badge/status-license_not_detected-lightgrey) | A client for the Douban API with a UI inspired by NetEase Music. | 928 | ![last commit](https://img.shields.io/github/last-commit/forezp/banya) |  |
 | **[`Birday`](https://github.com/m-i-n-a-r/birday "link")** | ![no_open_code](https://img.shields.io/badge/status-no_open_code-orange) | A beautiful and helpful birthday calendar and reminder app. | 1,190 | ![last commit](https://img.shields.io/github/last-commit/m-i-n-a-r/birday) | [`[playstore]`](https://play.google.com/store/apps/details?id=com.minar.birday "playstore") |
 | **[`COVID Diary`](https://github.com/apozas/contactdiary "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | Helps you keep a private log of people you have recently been with. | 45 | ![last commit](https://img.shields.io/github/last-commit/apozas/contactdiary) |  |
