@@ -1,6 +1,6 @@
 {
     "title": "Productivity",
-    "emoji": "\ud83d\udc69\u200d\ud83d\udd27",
+    "emoji": "👩‍🔧",
     "apps": [
         {
             "name": "GitJournal",
@@ -47,7 +47,7 @@
         },
         {
             "name": "Orgzly",
-            "description": "An outliner for taking notes and managing to-do lists. You can keep notebooks stored in plain-text and have them synchronized with a directory on your mobile device, SD card or Dropbox. Notebooks are saved in Org mode\u2019s file format. Org mode is for keeping notes, maintaining TODO lists, planning projects, and authoring documents with a fast and effective plain-text system.",
+            "description": "An outliner for taking notes and managing to-do lists. You can keep notebooks stored in plain-text and have them synchronized with a directory on your mobile device, SD card or Dropbox. Notebooks are saved in Org mode’s file format. Org mode is for keeping notes, maintaining TODO lists, planning projects, and authoring documents with a fast and effective plain-text system.",
             "source": "https://github.com/orgzly/orgzly-android",
             "added": "2022-01-28",
             "fdroid": "https://f-droid.org/packages/com.orgzly",
@@ -365,6 +365,13 @@
             "description": "A platform to automatically detect what a user might be interested in buying.",
             "source": "https://github.com/prabhakar267/vertikin",
             "added": "2026-09-16"
+        },
+        {
+            "name": "Lille",
+            "description": "Lille is a free, open-source autonomous AI agent for Android. She chats, runs tasks in a visible browser panel, backs up encrypted to your own Google Drive, and carries a capped companion wallet. No account, no subscription, no API key to buy.",
+            "source": "https://github.com/Townsvilledh/free-agent",
+            "added": "2026-12-14",
+            "website": "https://bitcoin-or-nothing.pages.dev/invite"
         }
     ]
 }
