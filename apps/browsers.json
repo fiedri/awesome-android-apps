@@ -23,6 +23,13 @@
             "playstore": "https://play.google.com/store/apps/details?id=arun.com.chromer"
         },
         {
+            "name": "Noble Browser",
+            "description": "DeGoogled Android browser replacing Chromium with the Ladybird engine.",
+            "source": "https://github.com/harvatechs/Noble",
+            "added": "2026-04-12",
+            "website": "https://harvatechs.github.io/Noble/"
+        },
+        {
             "name": "Privacy Browser",
             "description": "Most browsers silently give websites massive amounts of information that allows them to track you and compromise your privacy. In contrast, privacy sensitive features are disabled by default in Privacy Browser. If one of these technologies is required for a website to function correctly, the user may choose to turn it on for just that visit. Or, they can use domain settings to automatically turn on certain features when entering a specific website and turn them off again when leaving.",
             "source": "https://gitweb.stoutner.com/?p=PrivacyBrowserAndroid.git",
