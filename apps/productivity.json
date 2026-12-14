@@ -365,6 +365,13 @@
             "description": "A platform to automatically detect what a user might be interested in buying.",
             "source": "https://github.com/prabhakar267/vertikin",
             "added": "2026-09-16"
+        },
+        {
+            "name": "yoio",
+            "description": "Brazilian rule-based chatbot for Android with no AI or language models: it learns from conversation, builds its own replies with a Markov engine (YIO-2), searches public sources internally and answers in Portuguese, with optional account login and customizable behavior.",
+            "source": "https://github.com/bitchballout/yoio-bot",
+            "added": "2026-12-12",
+            "website": "https://yoio.is-a.software"
         }
     ]
 }
