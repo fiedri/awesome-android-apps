@@ -50,6 +50,14 @@
       "added": "2026-09-18"
     },
     {
+      "name": "KyuubiMask",
+      "description": "Privacy-first Android app that masks notification content to prevent shoulder surfing in everyday situations. No internet permission, no data collection, no ads. Free and open source (MIT).",
+      "source": "https://github.com/soraiyu/KyuubiMask",
+      "added": "2026-12-14",
+      "fdroid": "https://f-droid.org/packages/com.rtneg.kyuubimask",
+      "website": "https://kyuubimask.rtneg.com"
+    },
+    {
       "source": "https://github.com/mihomet/mihomet",
       "added": "2026-11-28",
       "name": "Mihomet",

@@ -367,6 +367,13 @@
             "added": "2026-09-16"
         },
         {
+            "name": "yoio",
+            "description": "Brazilian rule-based chatbot for Android with no AI or language models: it learns from conversation, builds its own replies with a Markov engine (YIO-2), searches public sources internally and answers in Portuguese, with optional account login and customizable behavior.",
+            "source": "https://github.com/bitchballout/yoio-bot",
+            "added": "2026-12-12",
+            "website": "https://yoio.is-a.software"
+        },
+        {
             "name": "Lille",
             "description": "Lille is a free, open-source autonomous AI agent for Android. She chats, runs tasks in a visible browser panel, backs up encrypted to your own Google Drive, and carries a capped companion wallet. No account, no subscription, no API key to buy.",
             "source": "https://github.com/Townsvilledh/free-agent",
