@@ -44,7 +44,7 @@
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
 | **[`Annapurna`](https://github.com/shashanks1011/annapurna "link")** | [🏠 Life Style](#life-style) | 2026-12-14 |  |
-| **[`yoio`](https://github.com/bitchballout/yoio-bot "link")** | [👩‍🔧 Productivity](#productivity) | 2026-12-12 | [`[website]`](https://yoio.is-a.software "website") |
+| **[`yoio`](https://github.com/bitchballout/yoio-bot "link")** | [👩‍🔧 Productivity](#productivity) | 2026-12-12 | [`[website]`](https://yoio.is-a.bot "website") |
 | **[`AndCode`](https://github.com/yuga-hashimoto/and-code "link")** | [💻 Programming](#programming) | 2026-12-12 | [`[f-droid]`](https://f-droid.org/packages/com.yugahashimoto.andcode/ "f-droid") |
 | **[`Hortay`](https://github.com/lyosu/hortay-android "link")** | [📰 News & Magazines](#news-and-magazines) | 2026-12-11 | [`[playstore]`](https://play.google.com/store/apps/details?id=dev.lyo.hortay "playstore") |
 | **[`Lille`](https://github.com/Townsvilledh/free-agent "link")** | [👩‍🔧 Productivity](#productivity) | 2026-12-14 | [`[website]`](https://bitcoin-or-nothing.pages.dev/invite "website") |
@@ -676,7 +676,7 @@
 | **[`tudounotepad`](https://github.com/geminiwen/tudounotepad "link")** | ![license_not_detected](https://img.shields.io/badge/status-license_not_detected-lightgrey) | A simple Notepad application developed using Kotlin. | 108 | ![last commit](https://img.shields.io/github/last-commit/geminiwen/tudounotepad) |  |
 | **[`Turbo Editor`](https://github.com/vmihalachi/turbo-editor "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | A simple, powerful, and open-source text editor for Android. | 1,364 | ![last commit](https://img.shields.io/github/last-commit/vmihalachi/turbo-editor) |  |
 | **[`VertiKin`](https://github.com/prabhakar267/vertikin "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | A platform to automatically detect what a user might be interested in buying. | 81 | ![last commit](https://img.shields.io/github/last-commit/prabhakar267/vertikin) |  |
-| **[`yoio`](https://github.com/bitchballout/yoio-bot "link")** |  | Brazilian rule-based chatbot for Android with no AI or language models: it learns from conversation, builds its own replies with a Markov engine (YIO-2), searches public sources internally and answers in Portuguese, with optional account login and customizable behavior. | ![Stars](https://badgen.net/github/stars/bitchballout/yoio-bot) | ![last commit](https://img.shields.io/github/last-commit/bitchballout/yoio-bot) | [`[website]`](https://yoio.is-a.software "website") |
+| **[`yoio`](https://github.com/bitchballout/yoio-bot "link")** |  | Brazilian rule-based chatbot for Android with no AI or language models: it learns from conversation, builds its own replies with its YIO-3 engine (Leve/Normal/Max variants), searches public sources internally and answers in Portuguese, with optional account login and customizable behavior. | ![Stars](https://badgen.net/github/stars/bitchballout/yoio-bot) | ![last commit](https://img.shields.io/github/last-commit/bitchballout/yoio-bot) | [`[website]`](https://yoio.is-a.bot "website") |
 
 [**`^ back to top ^`**](#title)
 
