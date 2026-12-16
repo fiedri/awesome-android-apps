@@ -368,10 +368,10 @@
         },
         {
             "name": "yoio",
-            "description": "Brazilian rule-based chatbot for Android with no AI or language models: it learns from conversation, builds its own replies with a Markov engine (YIO-2), searches public sources internally and answers in Portuguese, with optional account login and customizable behavior.",
+            "description": "Brazilian rule-based chatbot for Android with no AI or language models: it learns from conversation, builds its own replies with its YIO-3 engine (Leve/Normal/Max variants), searches public sources internally and answers in Portuguese, with optional account login and customizable behavior.",
             "source": "https://github.com/bitchballout/yoio-bot",
             "added": "2026-12-12",
-            "website": "https://yoio.is-a.software"
+            "website": "https://yoio.is-a.bot"
         },
         {
             "name": "Lille",
