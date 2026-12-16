@@ -70,6 +70,13 @@
             "added": "2026-09-16"
         },
         {
+            "name": "Mohnish Island",
+            "description": "A free and open source Dynamic Island-style live-activity pill for Android showing music, charging, calls, navigation, recording and notifications, with animated quick alerts. No ads, tracking or internet permission; signed APKs on GitHub Releases, Android 9 and newer.",
+            "source": "https://github.com/mohnish-ydv/mohnish-island",
+            "added": "2026-12-16",
+            "website": "https://mohnish-ydv.github.io/mohnish-island/"
+        },
+        {
             "name": "Muzei Live Wallpaper",
             "description": "A live wallpaper that gently refreshes your home screen each day with famous works of art.",
             "source": "https://github.com/muzei/muzei",
