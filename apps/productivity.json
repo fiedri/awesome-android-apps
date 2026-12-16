@@ -279,6 +279,14 @@
             "playstore": "https://play.google.com/store/apps/details?id=io.github.sak.read.it.later"
         },
         {
+            "source": "https://github.com/lucianrme/rme-pdf-scanner",
+            "added": "2026-12-16",
+            "name": "RME: Private PDF Scanner",
+            "description": "Scan documents and books, search text using on-device Google ML Kit OCR, and redact selected matches in a separate PDF.",
+            "playstore": "https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor",
+            "website": "https://synapseworks.org/rme-pdf-scanner/"
+        },
+        {
             "name": "ShutUp!",
             "description": "An app to automatically silence your phone based on your calendar events.",
             "source": "https://github.com/RitwickVerma/ShutUp",
