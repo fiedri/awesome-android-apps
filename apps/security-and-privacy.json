@@ -28,6 +28,12 @@
       "playstore": "https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall"
     },
     {
+      "name": "BakaBlocker",
+      "description": "Disables preinstalled bloatware, background trackers and throttling services (such as Xiaomi PowerKeeper and Joyose) in one tap, right on the phone: no PC, no root. A one-time wireless debugging setup, then a built-in auto-reconnect after every reboot. Built for Xiaomi HyperOS, with a safe universal mode for other brands. Zero ads, zero telemetry.",
+      "source": "https://gitlab.com/YKupriyanov/BakaBlocker",
+      "added": "2026-12-18"
+    },
+    {
       "name": "Blokada",
       "description": "A free, open source, compact, fast ad blocker for Android that works for all apps and does not require root because it uses the VPN API.",
       "source": "https://github.com/blokadaorg/blokada",
