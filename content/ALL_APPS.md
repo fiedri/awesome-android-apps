@@ -118,6 +118,7 @@
 | App | Status | Description | Stars | Last commit | Links |
 |-----|--------|-------------|-------|-------------|-------|
 | **[`MoeList`](https://github.com/axiel7/MoeList "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | Another unofficial Android MAL(MyAnimeList) client, track your progress in both anime and mangas. See top charts, search, and manage your list. | 655 | ![last commit](https://img.shields.io/github/last-commit/axiel7/MoeList) | [`[playstore]`](https://play.google.com/store/apps/details?id=com.axiel7.moelist "playstore") |
+| **[`Otraku`](https://github.com/lotusprey/otraku "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | An unofficial AniList client for Android and iOS. | 461 | ![last commit](https://img.shields.io/github/last-commit/lotusprey/otraku) | [`[playstore]`](https://play.google.com/store/apps/details?id=com.otraku.app "playstore") |
 
 [**`^ back to top ^`**](#title)
 

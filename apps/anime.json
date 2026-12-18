@@ -8,6 +8,14 @@
             "source": "https://github.com/axiel7/MoeList",
             "added": "2022-01-28",
             "playstore": "https://play.google.com/store/apps/details?id=com.axiel7.moelist"
+        },
+        {
+        	"name": "Otraku",
+        	"description": "An unofficial AniList client for Android and iOS",
+        	"source": "https://github.com/lotusprey/otraku",
+        	"added": "2026-12-18",
+        	"playstore": "https://play.google.com/store/apps/details?id=com.otraku.app",
+        	"fdroid": "https://apt.izzysoft.de/fdroid/index/apk/com.otraku.app"
         }
     ]
 }
