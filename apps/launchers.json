@@ -20,6 +20,13 @@
             "playstore": "https://play.google.com/store/apps/details?id=app.olauncher"
         },
         {
+            "source": "https://github.com/jarno-de-coninck/orvyn",
+            "added": "2026-12-19",
+            "name": "Orvyn",
+            "description": "One-handed Android launcher with a live home screen editor, custom gestures, widget stacks and four switchable layouts. Its app drawer includes calculations and unit conversions.",
+            "website": "https://jarno-de-coninck.github.io/Orvyn/"
+        },
+        {
             "name": "Rootless Pixel Launcher",
             "description": "A close to AOSP launcher that only changes the necessary code to allow for small extensions and backporting to older Android versions. Pixel Launcher is focused on simplicity and rock solid stability.",
             "source": "https://github.com/amirzaidi/Launcher3",
