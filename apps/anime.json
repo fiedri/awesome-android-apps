@@ -1,7 +1,14 @@
 {
     "title": "Anime",
-    "emoji": "\ud83c\uddef\ud83c\uddf5",
+    "emoji": "🇯🇵",
     "apps": [
+        {
+            "name": "MiaoYue",
+            "description": "Local-first manga reader: import your own ZIP/CBZ/RAR/PDF/folders, paged / scroll / webtoon modes, on-device Japanese OCR translation (local llama.cpp or your own OpenAI-compatible endpoint), private shelf, WebDAV sync. No built-in content sources, no accounts, no telemetry.",
+            "source": "https://github.com/121922262006/miaoyue",
+            "added": "2026-12-19",
+            "website": "https://github.com/121922262006/miaoyue/releases/latest"
+        },
         {
             "name": "MoeList",
             "description": "Another unofficial Android MAL(MyAnimeList) client, track your progress in both anime and mangas. See top charts, search, and manage your list.",
