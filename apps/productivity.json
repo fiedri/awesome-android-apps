@@ -247,6 +247,12 @@
             "playstore": "https://play.google.com/store/apps/details?id=com.owncloud.android"
         },
         {
+            "source": "https://github.com/sonnik73/pin",
+            "added": "2026-12-19",
+            "name": "Pin",
+            "description": "Plan daily tasks, set recurring reminders and track habits offline without an account. Share Markdown data with the Windows app using a single file."
+        },
+        {
             "name": "PocketPal AI",
             "description": "An on-device AI assistant powered by small language models (SLMs).",
             "source": "https://github.com/a-ghorbani/pocketpal-ai",
