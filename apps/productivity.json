@@ -316,6 +316,15 @@
             "added": "2026-09-16"
         },
         {
+            "source": "https://github.com/friesi23/mhabit",
+            "added": "2026-12-19",
+            "name": "Table Habit",
+            "description": "Table Habit is a free, open-source app for building small habits. Track habits you want to build or break, see your progress with scores and charts, and optionally sync across devices via WebDAV. It works offline and requires no account.",
+            "fdroid": "https://f-droid.org/packages/io.github.friesi23.mhabit/",
+            "playstore": "https://play.google.com/store/apps/details?id=io.github.friesi23.mhabit",
+            "website": "https://github.com/FriesI23/mhabit/wiki/Installation"
+        },
+        {
             "name": "Text Fairy",
             "description": "An OCR app that converts images to text, which can then be edited or shared.",
             "source": "https://github.com/renard314/textfairy",
