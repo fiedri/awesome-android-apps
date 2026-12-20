@@ -23,6 +23,13 @@
             "added": "2026-10-22"
         },
         {
+            "name": "Naron",
+            "description": "Native Rust/egui Android client and bridge for running Claude Code, OpenAI Codex, Google Antigravity, Kimi, and local Ollama LLMs in Termux or on a PC over LAN or Tailscale. Combines streaming chat with tool-call approvals, a file browser, a syntax-highlighted code editor, and persistent shell tabs.",
+            "source": "https://github.com/Chlebqowy/naron",
+            "website": "https://chlebqowy.github.io/naron/",
+            "added": "2026-12-20"
+        },
+        {
             "name": "Termux",
             "description": "An Android terminal emulator and Linux environment app that works directly with no rooting or setup required. A minimal base system is installed automatically - additional packages are available using the APT package manager.",
             "source": "https://github.com/termux/termux-app",
