@@ -29,6 +29,12 @@
             "playstore": "https://play.google.com/store/apps/details?id=de.behla.daylight"
         },
         {
+            "name": "Dusk",
+            "description": "100% offline, pure-black AMOLED migraine, chronic pain & medication tracker built for photophobia. Features 1-Tap crisis logging (home widget & Quick Settings tile), preventive/acute stock tracking, and 1-page A4 PDF consultation reports. No account, no ads, no telemetry.",
+            "source": "https://github.com/Tacosknight/Dusk",
+            "added": "2026-12-21"
+        },
+        {
             "name": "fitPlant",
             "description": "A fitness app where you grow virtual plants by tracking your exercise.",
             "source": "https://github.com/KrisKodira/fitPlant",
