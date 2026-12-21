@@ -124,6 +124,13 @@
       "website": "https://auroraoss.com/app_info.php?app_id=3"
     },
     {
+      "name": "Workbench VPN",
+      "description": "VPN client for your own Trojan/TLS servers, built on the Mihomo core. Imports an encrypted server list from the Proxy Workbench desktop app, checks DNS before connecting, switches to a working server when one fails and can route only selected apps. Android 10+ ARM64, signed APK, GPL-3.0, Russian-language interface.",
+      "source": "https://github.com/DavidVoitenko/proxy-workbench/tree/main/native/android-vpn",
+      "added": "2026-12-21",
+      "website": "https://github.com/DavidVoitenko/proxy-workbench/releases/latest"
+    },
+    {
       "name": "Yet Another Call Blocker",
       "description": "A free and open source application that can block unwanted calls or warn about probable intentions of callers using a third-party crowdsourced phone number database (from some other proprietary app).",
       "source": "https://gitlab.com/xynngh/YetAnotherCallBlocker",
