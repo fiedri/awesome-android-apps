@@ -58,6 +58,14 @@
       "website": "https://kyuubimask.rtneg.com"
     },
     {
+      "name": "L×Box",
+      "description": "VPN and proxy client for Android built on a sing-box fork. Supports WireGuard, AmneziaWG, Tailscale and VLESS, with routing by app, domain or IP. No ads. Free and open source (GPL-3.0).",
+      "source": "https://github.com/Leadaxe/LxBox",
+      "added": "2026-12-22",
+      "fdroid": "https://f-droid.org/packages/com.leadaxe.lxbox",
+      "playstore": "https://play.google.com/store/apps/details?id=com.leadaxe.lxbox"
+    },
+    {
       "source": "https://github.com/mihomet/mihomet",
       "added": "2026-11-28",
       "name": "Mihomet",
