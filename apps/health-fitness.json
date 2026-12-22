@@ -85,6 +85,13 @@
             "playstore": "https://play.google.com/store/apps/details?id=com.raeduslabs.soulsyncapp"
         },
         {
+            "name": "Terhon Zen",
+            "description": "Minimalist meditation companion with a 100% offline on-device AI Vipassana guide, 50 meditation sounds, binaural beats, breathing pacer, and Vipassana timer. No ads or tracking.",
+            "source": "https://github.com/farulev/terhon-zen",
+            "added": "2026-12-22",
+            "website": "https://terhon.com"
+        },
+        {
             "name": "TooClose",
             "description": "Covers the screen when a child holds the phone or tablet too close, similar to iPhone Screen Distance. Uses the front camera and Android's built-in face detector entirely on the device, with no internet permission.",
             "source": "https://github.com/monarchsofchaos004-gif/tooclose",
