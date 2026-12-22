@@ -30,6 +30,12 @@
             "added": "2026-09-16"
         },
         {
+            "name": "Exercio",
+            "description": "Free, offline guitar practice app for Android with personalized routines (Guitar DNA), 147 practice topics, dual timers, a six-sound-pack metronome that runs with the screen locked, tempo progression, and full session history. No ads, analytics, or internet permission.",
+            "source": "https://github.com/SamDozer/exercio",
+            "added": "2026-12-22"
+        },
+        {
             "name": "festnimbus",
             "description": "An open-source college app for the technical fest of NIT Hamirpur, India.",
             "source": "https://github.com/appteam-nith/festnimbus",
