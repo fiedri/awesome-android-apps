@@ -326,6 +326,13 @@
             "playstore": "https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp"
         },
         {
+            "source": "https://github.com/saroo98/klipino",
+            "added": "2026-12-22",
+            "name": "Klipino",
+            "description": "Save copied text and pictures on Android with Shizuku. Search your history from Quick Settings without switching keyboards.",
+            "website": "https://saroo98.github.io/klipino/"
+        },
+        {
             "name": "LibreTorrent",
             "description": "An ad-free, open-source, Material Design torrent client.",
             "source": "https://github.com/proninyaroslav/libretorrent",
