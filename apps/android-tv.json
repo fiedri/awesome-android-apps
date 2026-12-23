@@ -24,6 +24,12 @@
             "playstore": "https://play.google.com/store/apps/details?id=com.nuvio.app"
         },
         {
+            "name": "RAY",
+            "description": "Launcher for Android TV and projectors with a Continue watching row, an app drawer and themes that switch between day and night. An optional phone app or browser page works as a remote with an air mouse. No analytics and no account. Currently in beta.",
+            "source": "https://github.com/MadeinTaly/ray-launcher",
+            "added": "2026-12-23"
+        },
+        {
             "name": "SmartTubeNext",
             "description": "An ad-free client for watching YouTube on Android TV boxes, with a built-in updater.",
             "source": "https://github.com/yuliskov/SmartTube",
