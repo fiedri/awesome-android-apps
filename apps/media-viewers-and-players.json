@@ -197,6 +197,15 @@
             "added": "2026-09-16"
         },
         {
+            "name": "CassetteCat",
+            "description": "A music player for the music you own. Plays the songs on your phone, your Jellyfin or Subsonic server, and internet radio, with synced lyrics, an equalizer, Android Auto, scrobbling, listening stats and a remote for the desktop app. No account, ads or tracking.",
+            "source": "https://github.com/samyyy2311/CassetteCat",
+            "added": "2026-12-24",
+            "fdroid": "https://f-droid.org/packages/in.caffeinelabs.cassettecat",
+            "playstore": "https://play.google.com/store/apps/details?id=in.caffeinelabs.cassettecat",
+            "website": "https://cassettecat.caffeinelabs.in/"
+        },
+        {
             "name": "CloudStream",
             "description": "An Android app for streaming and downloading movies, TV shows, and anime.",
             "source": "https://github.com/recloudstream/cloudstream",
