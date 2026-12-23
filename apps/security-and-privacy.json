@@ -117,6 +117,15 @@
       "website": "https://unbraid.app"
     },
     {
+      "name": "URnetwork",
+      "description": "Decentralized VPN whose traffic exits through other members' devices instead of a provider's datacenter. An account needs no email address, sharing your own connection is optional, and there is a free plan of 30 GiB a day beside a paid one.",
+      "source": "https://github.com/urnetwork/android",
+      "added": "2026-12-23",
+      "fdroid": "https://f-droid.org/packages/com.bringyour.network",
+      "playstore": "https://play.google.com/store/apps/details?id=com.bringyour.network",
+      "website": "https://ur.io"
+    },
+    {
       "name": "Warden",
       "description": "A FOSS app management utility with beautiful material design. This app detects trackers & loggers and allows you to disable them. It also features an advanced profile based app de-bloater.",
       "source": "https://gitlab.com/AuroraOSS/AppWarden",
