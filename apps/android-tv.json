@@ -17,6 +17,13 @@
             "playstore": "https://play.google.com/store/apps/details?id=org.jellyfin.androidtv"
         },
         {
+            "name": "MidnightBeam",
+            "description": "Screen dimmer and warm filter for Android TV boxes, projectors, TVs and phones. It draws over everything, video included, and changes apply without a flash. Controlled with the TV remote, from a phone browser on the local network, ADB or Home Assistant, with a daily or weekly schedule.",
+            "source": "https://github.com/MadeinTaly/midnightbeam",
+            "added": "2026-12-23",
+            "fdroid": "https://f-droid.org/packages/dev.midnightbeam"
+        },
+        {
             "name": "NuvioTV",
             "description": "A modern Android TV media player powered by the Stremio addon ecosystem.",
             "source": "https://github.com/NuvioMedia/NuvioTV",
