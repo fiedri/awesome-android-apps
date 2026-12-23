@@ -200,6 +200,12 @@
             "added": "2026-09-16"
         },
         {
+            "name": "Emberglass",
+            "description": "App for InfiRay Tiny1-C USB-C thermal cameras such as the P2 Pro and Topdon TC001. Live radiometric view, up to six measurement areas, condensation and mold risk, electrical inspection, float32 TIFF photos, CSV monitoring and streaming to a browser on the local network, without a vendor SDK.",
+            "source": "https://github.com/MadeinTaly/emberglass",
+            "added": "2026-12-23"
+        },
+        {
             "name": "FBReaderJ",
             "description": "A free and ad-free multi-platform ebook reader supporting many formats.",
             "source": "https://github.com/geometer/FBReaderJ",
