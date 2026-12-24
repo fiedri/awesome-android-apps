@@ -303,7 +303,7 @@
             "source": "https://github.com/ProfessorEngineergit/tentako",
             "added": "2026-12-24",
             "name": "Tentako",
-            "description": "GitHub client with a triage inbox, code review with line comments and suggestions, issues, code browsing, live Actions progress and home screen widgets. Works offline, has a demo mode without an account, no ads and no tracking.",
+            "description": "A beautiful FOSS GitHub app to replace the official one. Inbox, reviews, issues, code and Actions in one place, with your own tabs, widgets and themes.",
             "website": "https://tentako.org"
         }
     ]
