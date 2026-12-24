@@ -118,7 +118,7 @@
     },
     {
       "name": "URnetwork",
-      "description": "Decentralized VPN whose traffic exits through other members' devices instead of a provider's datacenter. An account needs no email address, sharing your own connection is optional, and there is a free plan of 30 GiB a day beside a paid one.",
+      "description": "Decentralized VPN whose traffic exits through providers run by the community. An account needs no email address, sharing your own connection is optional, and there is a free plan of 30 GiB a day beside a paid one.",
       "source": "https://github.com/urnetwork/android",
       "added": "2026-12-23",
       "fdroid": "https://f-droid.org/packages/com.bringyour.network",
