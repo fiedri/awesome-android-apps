@@ -125,7 +125,7 @@
     },
     {
       "name": "Workbench VPN",
-      "description": "VPN client for your own Trojan/TLS servers, built on the Mihomo core. Imports an encrypted server list from the Proxy Workbench desktop app, checks DNS before connecting, switches to a working server when one fails and can route only selected apps. Android 10+ ARM64, signed APK, GPL-3.0, Russian-language interface.",
+      "description": "Free VPN that finds servers by itself: it tests public ones on your phone, connects to one that really opens pages and moves to another when it goes silent. Also works with your own servers and subscriptions, finds free proxies and runs on Android TV.",
       "source": "https://github.com/DavidVoitenko/proxy-workbench/tree/main/native/android-vpn",
       "added": "2026-12-21",
       "website": "https://github.com/DavidVoitenko/proxy-workbench/releases/latest"
