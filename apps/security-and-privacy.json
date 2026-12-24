@@ -74,6 +74,13 @@
       "website": "https://www.netguard.me"
     },
     {
+      "name": "Nova VPN",
+      "description": "Free and open source VPN client for Android with no account, no signup and no ads. One big eclipse dial connects to the fastest free public VPN Gate or VPNBook server. The server picker has search, flags and ping. The app has a Limits screen and no analytics.",
+      "source": "https://github.com/saltbox-studio/nova-vpn",
+      "added": "2026-12-24",
+      "website": "https://saltbox-studio.github.io/nova-vpn/"
+    },
+    {
       "name": "PCAPdroid",
       "description": "Monitor and export the network traffic of your device. The app simulates a VPN to achieve non-root capture but, contrary to a VPN, the traffic is processed locally into the device. The built-in traffic monitor lets you detect suspicious connections made by user and system apps.",
       "source": "https://github.com/emanuele-f/PCAPdroid",
