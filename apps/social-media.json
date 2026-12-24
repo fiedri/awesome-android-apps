@@ -298,6 +298,13 @@
             "description": "A social connection app with a focus on Material Design. (Archived)",
             "source": "https://github.com/FreedomZZQ/YouJoin-Android",
             "added": "2026-09-16"
+        },
+        {
+            "source": "https://github.com/ProfessorEngineergit/tentako",
+            "added": "2026-12-24",
+            "name": "Tentako",
+            "description": "GitHub client with a triage inbox, code review with line comments and suggestions, issues, code browsing, live Actions progress and home screen widgets. Works offline, has a demo mode without an account, no ads and no tracking.",
+            "website": "https://tentako.org"
         }
     ]
 }
