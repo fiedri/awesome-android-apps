@@ -16,6 +16,13 @@
             "added": "2022-01-28"
         },
         {
+            "name": "Limes",
+            "description": "An independent Android browser built on the Ladybird engine (LibWeb and LibJS, not Chromium or WebView). Alpha; supports signed Mozilla XPI extensions, bookmarks, per-site zoom and WebGPU demos. Source is BSD-2-Clause.",
+            "source": "https://github.com/TenLux-dev/ladybird-android",
+            "added": "2026-12-26",
+            "website": "https://tenlux.tech/limes/"
+        },
+        {
             "name": "Lynket",
             "description": "Android browser app based on Custom Tabs protocol. Lynket utilizes Chrome Custom Tab API to create a customized browsing experience while adding innovative features like background loading with floating bubbles, article mode and multitasking using Android's recent menu.",
             "source": "https://github.com/arunkumar9t2/lynket-browser",
