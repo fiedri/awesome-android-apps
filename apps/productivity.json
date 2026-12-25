@@ -279,6 +279,14 @@
             "playstore": "https://play.google.com/store/apps/details?id=io.github.sak.read.it.later"
         },
         {
+            "source": "https://github.com/Azyrn/Scanly",
+            "added": "2026-12-25",
+            "name": "Scanly",
+            "description": "Document scanner and PDF toolbox. Scans pages to PDF, recognizes text on the device, reads barcodes and QR codes, and merges, splits, signs, compresses and converts PDF files offline without an account. Optional AI features use a hosted service and need a sign-in.",
+            "playstore": "https://play.google.com/store/apps/details?id=com.skeler.scanely",
+            "website": "https://scanlyocr.com"
+        },
+        {
             "name": "ShutUp!",
             "description": "An app to automatically silence your phone based on your calendar events.",
             "source": "https://github.com/RitwickVerma/ShutUp",
