@@ -3,6 +3,12 @@
     "emoji": "\ud83d\udc69\u200d\ud83d\udd27",
     "apps": [
         {
+            "source": "https://github.com/snoopyzak/duskwarden",
+            "added": "2026-12-25",
+            "name": "Duskwarden",
+            "description": "A dark fantasy daily planner. Finish tasks to earn XP and climb seven ranks, with reminders that ring when the app is closed, reusable checklists, notes and a focus timer. Works offline, with no accounts, ads or tracking."
+        },
+        {
             "name": "GitJournal",
             "description": "Mobile first notes integrated with GitJournal. It transparently makes commits in your git repo of choice. The files can be stored in Markdown, Txt or OrgMode",
             "source": "https://github.com/GitJournal/GitJournal",
