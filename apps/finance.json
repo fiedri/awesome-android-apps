@@ -40,6 +40,13 @@
             "added": "2026-09-16"
         },
         {
+            "name": "Flick Wallet",
+            "description": "Open-source native Android cryptocurrency wallet for Bitcoin, Ethereum, Tron, and Solana. The app is licensed under GPL-3.0-only and distributed as an APK from its website.",
+            "source": "https://github.com/xianwen/flickwallet",
+            "added": "2026-12-26",
+            "website": "https://flickwallet.app"
+        },
+        {
             "name": "GnuCash",
             "description": "The official mobile companion app for GnuCash desktop.",
             "source": "https://github.com/codinguser/gnucash-android",
