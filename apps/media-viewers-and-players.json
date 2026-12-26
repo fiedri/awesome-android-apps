@@ -1,6 +1,6 @@
 {
     "title": "Media Viewers and Players",
-    "emoji": "\u23ef",
+    "emoji": "⏯",
     "apps": [
         {
             "source": "https://github.com/jazzy1133/airvia",
@@ -102,6 +102,12 @@
             "fdroid": "https://f-droid.org/packages/com.simplemobiletools.gallery.pro",
             "playstore": "https://play.google.com/store/apps/details?id=com.simplemobiletools.gallery",
             "website": "https://www.simplemobiletools.com/gallery"
+        },
+        {
+            "name": "SPlayer-Next Mobile",
+            "description": "Lyrics-focused open-source Android music player supporting LRC, enhanced LRC, QRC, YRC and TTML with word-by-word highlighting and translations, a floating lockable desktop-lyric overlay, Subsonic/Jellyfin/Emby self-hosted streaming, song recognition, and a sandboxed JS plugin system that runs existing LX Music source scripts unmodified.",
+            "source": "https://github.com/LiuyeStudio/SPlayer-Next-Mobile",
+            "added": "2026-12-26"
         },
         {
             "source": "https://github.com/fiedri/vibe-player",
