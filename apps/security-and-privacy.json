@@ -36,6 +36,13 @@
       "website": "https://blokada.org/"
     },
     {
+      "source": "https://github.com/sinamp00/Carbon",
+      "added": "2026-12-27",
+      "name": "Carbon",
+      "description": "A free, open-source, ad-free VPN client for Android 7 and newer, with built-in connection options, custom server imports and subscriptions, per-app routing, and VPN sharing over hotspot or USB without root. Includes WireGuard, Xray and sing-box engines.",
+      "website": "https://sinamp00.github.io/Carbon/"
+    },
+    {
       "name": "Exodus",
       "description": "Find out what trackers are embedded in apps installed on your smartphone. It lets you also know the permissions required by any apps on your smartphone. It helps you to take your privacy back!",
       "source": "https://github.com/Exodus-Privacy/exodus-android-app",
