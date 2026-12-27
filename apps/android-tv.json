@@ -17,6 +17,13 @@
             "playstore": "https://play.google.com/store/apps/details?id=org.jellyfin.androidtv"
         },
         {
+            "source": "https://github.com/kumaranandsingh/laddu-apple-tv",
+            "added": "2026-12-27",
+            "name": "Laddu TV",
+            "description": "An offline Android TV launcher with a remote-controlled app dock that fades into a full-screen art gallery after 20 seconds of inactivity.",
+            "website": "https://kumaranandsingh.github.io/Laddu-Apple-TV/demo/"
+        },
+        {
             "name": "NuvioTV",
             "description": "A modern Android TV media player powered by the Stremio addon ecosystem.",
             "source": "https://github.com/NuvioMedia/NuvioTV",

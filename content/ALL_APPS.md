@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`Laddu TV`](https://github.com/kumaranandsingh/laddu-apple-tv "link")** | [🎬 Android TV](#android-tv) | 2026-12-27 | [`[website]`](https://kumaranandsingh.github.io/Laddu-Apple-TV/demo/ "website") |
 | **[`Annapurna`](https://github.com/shashanks1011/annapurna "link")** | [🏠 Life Style](#life-style) | 2026-12-14 |  |
 | **[`yoio`](https://github.com/bitchballout/yoio-bot "link")** | [👩‍🔧 Productivity](#productivity) | 2026-12-12 | [`[website]`](https://yoio.is-a.software "website") |
 | **[`AndCode`](https://github.com/yuga-hashimoto/and-code "link")** | [💻 Programming](#programming) | 2026-12-12 | [`[f-droid]`](https://f-droid.org/packages/com.yugahashimoto.andcode/ "f-droid") |
@@ -82,6 +83,7 @@
 |-----|--------|-------------|-------|-------------|-------|
 | **[`Arivo`](https://github.com/ProdigyV21/ARVIO "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | ARVIO is an Android media hub for TV, phone, and tablet form factors. | 715 | ![last commit](https://img.shields.io/github/last-commit/ProdigyV21/ARVIO) | [`[playstore]`](https://play.google.com/store/apps/details?id=com.arvio.tv "playstore") |
 | **[`Jellyfin`](https://github.com/jellyfin/jellyfin-androidtv "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | A client for the Jellyfin media server, designed for Android TV and Fire TV devices. | 4,559 | ![last commit](https://img.shields.io/github/last-commit/jellyfin/jellyfin-androidtv) | [`[playstore]`](https://play.google.com/store/apps/details?id=org.jellyfin.androidtv "playstore") |
+| **[`Laddu TV`](https://github.com/kumaranandsingh/laddu-apple-tv "link")** |  | An offline Android TV launcher with a remote-controlled app dock that fades into a full-screen art gallery after 20 seconds of inactivity. | ![Stars](https://badgen.net/github/stars/kumaranandsingh/laddu-apple-tv) | ![last commit](https://img.shields.io/github/last-commit/kumaranandsingh/laddu-apple-tv) | [`[website]`](https://kumaranandsingh.github.io/Laddu-Apple-TV/demo/ "website") |
 | **[`NuvioTV`](https://github.com/NuvioMedia/NuvioTV "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | A modern Android TV media player powered by the Stremio addon ecosystem. | 2,686 | ![last commit](https://img.shields.io/github/last-commit/NuvioMedia/NuvioTV) |  |
 | **[`SmartTubeNext`](https://github.com/yuliskov/SmartTube "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | An ad-free client for watching YouTube on Android TV boxes, with a built-in updater. | 33,839 | ![last commit](https://img.shields.io/github/last-commit/yuliskov/SmartTube) |  |
 | **[`Vineyard`](https://github.com/hitherejoe/Vineyard "link")** | ![no_open_code](https://img.shields.io/badge/status-no_open_code-orange) | An open-source client for the Vine video service on Android TV. (Archived) | 718 | ![last commit](https://img.shields.io/github/last-commit/hitherejoe/Vineyard) |  |
