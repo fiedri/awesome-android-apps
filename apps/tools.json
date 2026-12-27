@@ -433,6 +433,14 @@
             "added": "2026-09-16"
         },
         {
+            "host": "GitHub",
+            "name": "Notify Relay",
+            "description": "Sends your notifications to a webhook you run, retries failed deliveries and clears a notification only after your server has received it. Fork of Message487, built from source.",
+            "stars_link": "https://img.shields.io/github/stars/elfenomenokim/notify-relay.svg?label=★&style=flat",
+            "source": "https://github.com/elfenomenokim/notify-relay",
+            "added": "2026-12-27"
+        },
+        {
             "name": "Obtainium",
             "description": "Get app updates directly from their source (e.g., GitHub, F-Droid).",
             "source": "https://github.com/ImranR98/Obtainium",
