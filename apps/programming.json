@@ -3,6 +3,14 @@
     "emoji": "\ud83d\udcbb",
     "apps": [
         {
+            "source": "https://github.com/morewebs/RMA",
+            "added": "2026-12-27",
+            "name": "RMA",
+            "description": "Follow and steer coding agents such as Claude Code, Codex and OpenCode that run on your own computers and servers. Start chats, read replies and answer approval requests from your phone. Traffic between devices is end-to-end encrypted by default, and you can host the relay yourself.",
+            "playstore": "https://play.google.com/store/apps/details?id=space.moreweb.openremote",
+            "website": "https://rma.sh"
+        },
+        {
             "source": "https://github.com/yuga-hashimoto/and-code",
             "added": "2026-12-12",
             "name": "AndCode",
