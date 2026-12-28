@@ -266,6 +266,13 @@
             "added": "2026-09-16"
         },
         {
+            "source": "https://github.com/maskarauder/micdrop",
+            "added": "2026-12-28",
+            "name": "MicDrop",
+            "description": "Stream audio from your Windows 11 (x64) PC over Wi-Fi to your Android 12+ (arm64) phone. Up to four paired phones can listen together. The desktop app and Android developer build are free. The Google Play version is a one-time purchase.",
+            "playstore": "https://play.google.com/store/apps/details?id=com.maskarauder.micdrop"
+        },
+        {
             "name": "Mixtape",
             "description": "Saves videos from Instagram, TikTok, YouTube and 1000+ sites into playlists to play offline, screen off. The hidden side: a private space for the playlists you'd rather keep to yourself. Move a playlist there and it disappears from the home screen, the share menu, the phone's gallery and the notifications. To get in, long-press the logo, then use your fingerprint.",
             "source": "https://github.com/emllegrand/mixtape",
