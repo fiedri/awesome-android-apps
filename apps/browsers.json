@@ -10,6 +10,13 @@
             "website": "https://www.bromite.org"
         },
         {
+            "name": "Dilobra",
+            "description": "An Android browser based on DuckDuckGo with per-site ad blocking, a Rust filter engine, private tabs, and optional app tracking protection.",
+            "source": "https://github.com/junaidman/dilobra",
+            "added": "2026-12-28",
+            "website": "https://dilobra.mohammadjunaid.site/"
+        },
+        {
             "name": "IceRaven",
             "description": "A web browser for Android, based on Mozilla's Fenix version of Firefox. Our goal is to be a close fork of the new Firefox for Android that seeks to provide users with more options, more opportunities to customize (including a broad extension library), and more.",
             "source": "https://github.com/fork-maintainers/iceraven-browser",
