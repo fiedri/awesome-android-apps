@@ -383,6 +383,12 @@
             "playstore": "https://play.google.com/store/apps/details?id=com.manichord.mgit"
         },
         {
+            "source": "https://github.com/yuxino/mimi",
+            "added": "2026-12-29",
+            "name": "Mimi",
+            "description": "Shows live captions and translations over other apps on Android 10 and later. Cloud services require your own credentials and may charge fees. Some apps block playback capture, and protected audio cannot be captured."
+        },
+        {
             "name": "MLManager",
             "description": "A modern, easy, and customizable app manager for Android.",
             "source": "https://github.com/javiersantos/MLManager",
