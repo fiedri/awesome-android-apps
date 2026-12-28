@@ -24,6 +24,12 @@
             "playstore": "https://play.google.com/store/apps/details?id=com.nuvio.app"
         },
         {
+            "name": "OpenStream TV",
+            "description": "A free, open-source IPTV player for Android TV, phones and tablets supporting Xtream Codes, M3U playlists, XMLTV EPG, catch-up, multi-screen, parental control, libmpv and ExoPlayer, and local Wi-Fi QR setup.",
+            "source": "https://github.com/EMRD95/openstream-tv",
+            "added": "2026-12-28"
+        },
+        {
             "name": "SmartTubeNext",
             "description": "An ad-free client for watching YouTube on Android TV boxes, with a built-in updater.",
             "source": "https://github.com/yuliskov/SmartTube",
