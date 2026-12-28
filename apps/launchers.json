@@ -33,6 +33,12 @@
             "name": "Telos Launcher",
             "description": "A search-focused Android launcher based on Kvaesitso. It offers unified search across apps, contacts, files and calendar events, along with configurable widgets and gestures.",
             "website": "https://koukomin.github.io/Telos-Launcher/"
+        },
+        {
+            "name": "DastLauncher",
+            "description": "A list-first launcher you can use with one thumb, with an alphabet rail, unified search and no internet permission.",
+            "source": "https://github.com/danielsebesta/DastLauncher",
+            "added": "2026-12-28"
         }
     ]
 }
