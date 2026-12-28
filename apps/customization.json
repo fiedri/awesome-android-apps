@@ -99,6 +99,14 @@
             "description": "A fast and efficient open-source wallpaper application for Android.",
             "source": "https://github.com/musenkishi/wally",
             "added": "2026-09-16"
+
+        },
+        {
+            "name": "Mohnish Island",
+            "description": "Dynamic island style live activity pill for Android with Screen Sense, a StandBy clock and a Gully Cricket scorer. Free, MIT, Android 9+, no INTERNET permission.",
+            "source": "https://github.com/mohnish-ydv/mohnish-island",
+            "added": "2026-12-28",
+            "website": "https://github.com/mohnish-ydv/mohnish-island/releases/latest"
         }
     ]
 }
