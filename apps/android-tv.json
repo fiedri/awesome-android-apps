@@ -10,6 +10,12 @@
             "playstore": "https://play.google.com/store/apps/details?id=com.arvio.tv"
         },
         {
+            "name": "IPTV Wiser Pro",
+            "description": "A free, open-source IPTV player for Android TV, phones, and tablets with the classic IPTV Smarters Pro layout, Xtream Codes and M3U support, XMLTV guide with catch-up, self-built libmpv and ExoPlayer playback, and local Wi-Fi QR/PIN setup.",
+            "source": "https://github.com/EMRD95/iptv-wiser-pro",
+            "added": "2026-12-28"
+        },
+        {
             "name": "Jellyfin",
             "description": "A client for the Jellyfin media server, designed for Android TV and Fire TV devices.",
             "source": "https://github.com/jellyfin/jellyfin-androidtv",
