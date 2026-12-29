@@ -316,6 +316,13 @@
             "added": "2026-09-16"
         },
         {
+            "source": "https://github.com/akhileshchandaluri/Tara",
+            "added": "2026-12-29",
+            "name": "Tara",
+            "description": "Voice assistant that does things inside your other apps: you say it, and Tara opens, taps, types, scrolls and books. Speech is understood on the phone, everyday things work without an AI service, and it stops before anything is paid.",
+            "website": "https://akhileshchandaluri.github.io/Tara/"
+        },
+        {
             "name": "Text Fairy",
             "description": "An OCR app that converts images to text, which can then be edited or shared.",
             "source": "https://github.com/renard314/textfairy",
