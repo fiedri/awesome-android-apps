@@ -475,6 +475,14 @@
             "added": "2026-09-16"
         },
         {
+            "host": "GitHub",
+            "name": "Podstem",
+            "description": "Brings AirPods settings and features to Android without an iPhone: noise control, battery, ear detection, Live Listen and background sounds. What works depends on the phone and Android version. A beta fork of LibrePods for Android 13 and later.",
+            "stars_link": "https://img.shields.io/github/stars/Harshit-sehgal/Podstem.svg?label=★&style=flat",
+            "source": "https://github.com/Harshit-sehgal/Podstem",
+            "added": "2026-12-30"
+        },
+        {
             "name": "PokePortal",
             "description": "A map application for finding PokeStops and Gyms in Pok\u00e9mon GO. (Archived)",
             "source": "https://github.com/yuzumone/PokePortal",
