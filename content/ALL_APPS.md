@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`Wondertrail`](https://github.com/theihtishaam/wondertrail "link")** | [🎓 Learning](#learning) | 2026-12-30 |  |
 | **[`Annapurna`](https://github.com/shashanks1011/annapurna "link")** | [🏠 Life Style](#life-style) | 2026-12-14 |  |
 | **[`yoio`](https://github.com/bitchballout/yoio-bot "link")** | [👩‍🔧 Productivity](#productivity) | 2026-12-12 | [`[website]`](https://yoio.is-a.software "website") |
 | **[`AndCode`](https://github.com/yuga-hashimoto/and-code "link")** | [💻 Programming](#programming) | 2026-12-12 | [`[f-droid]`](https://f-droid.org/packages/com.yugahashimoto.andcode/ "f-droid") |
@@ -388,6 +389,7 @@
 | **[`Stepik`](https://github.com/StepicOrg/stepik-android "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | An app offering free, certificate-based online courses on various subjects. | 196 | ![last commit](https://img.shields.io/github/last-commit/StepicOrg/stepik-android) | [`[playstore]`](https://play.google.com/store/apps/details?id=org.stepic.droid "playstore") |
 | **[`Umbrella`](https://github.com/securityfirst/Umbrella_android "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | An app to learn about digital and physical security, from comms to kidnapping. | 292 | ![last commit](https://img.shields.io/github/last-commit/securityfirst/Umbrella_android) |  |
 | **[`WaniKani for Android`](https://github.com/xiprox/WaniKani-for-Android "link")** | ![archived](https://img.shields.io/badge/status-archived-inactive) | An Android client for the popular kanji learning website wanikani.com. | 508 | ![last commit](https://img.shields.io/github/last-commit/xiprox/WaniKani-for-Android) |  |
+| **[`Wondertrail`](https://github.com/theihtishaam/wondertrail "link")** |  | Children practice counting, spelling and handwriting through offline games. Up to six people can save progress on one device, or play without a profile. | ![Stars](https://badgen.net/github/stars/theihtishaam/wondertrail) | ![last commit](https://img.shields.io/github/last-commit/theihtishaam/wondertrail) |  |
 
 [**`^ back to top ^`**](#title)
 
