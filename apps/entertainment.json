@@ -12,7 +12,14 @@
             "website": "https://antennapod.org"
         },
         {
-            "name": "Feeder",
+            "name": "BitChord +",
+            "description": "Unofficial GPLv3 fork of the BitChord YouTube Music client with real-stem karaoke that buffers instead of giving up on slower phones, Liquid Glass or Material You, widgets, lock screen, smoother automix and Smart Search.",
+            "source": "https://github.com/d-milkm4n/BitChord-Plus",
+            "added": "2026-12-30",
+            "website": "https://d-milkm4n.github.io/BitChord-Plus"
+            },
+    {
+        "name": "Feeder",
             "description": "This is a no-nonsense RSS/Atom/JSON feed reader app for Android, with offline reading, notification support, OPML import/export and material design.",
             "source": "https://gitlab.com/spacecowboy/Feeder",
             "added": "2022-01-28",
