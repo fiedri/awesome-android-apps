@@ -114,6 +114,12 @@
             "description": "An Android client for the popular kanji learning website wanikani.com.",
             "source": "https://github.com/xiprox/WaniKani-for-Android",
             "added": "2026-09-16"
+        },
+        {
+            "source": "https://github.com/theihtishaam/wondertrail",
+            "added": "2026-12-30",
+            "name": "Wondertrail",
+            "description": "Children practice counting, spelling and handwriting through offline games. Up to six people can save progress on one device, or play without a profile."
         }
     ]
 }
