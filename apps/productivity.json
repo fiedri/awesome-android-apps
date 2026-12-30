@@ -201,6 +201,13 @@
             "added": "2026-09-16"
         },
         {
+            "source": "https://github.com/1zhangyy1/momoding",
+            "added": "2026-12-30",
+            "name": "Momoding",
+            "description": "Ask this AI assistant to build a packing list. Check off items on your Android home screen, then open the mini app inside Momoding to see what's left. Interactive widgets need Android 12 or later and a compatible launcher. Building a mini app requires a model provider that may charge for usage.",
+            "website": "https://momoding.pages.dev/en/"
+        },
+        {
             "name": "My Brain",
             "description": "An all-in-one app for managing tasks, notes, events, and more.",
             "source": "https://github.com/mhss1/MyBrain",
