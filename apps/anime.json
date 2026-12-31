@@ -3,6 +3,12 @@
     "emoji": "\ud83c\uddef\ud83c\uddf5",
     "apps": [
         {
+            "name": "Editotsu",
+            "description": "Android client for anime, manga, and novels with AniList and MyAnimeList sync, forked from Dantotsu. Redesigned in Material 3 Expressive with deep UI customization, an mpv player with styled subtitles, opening skip, and GPU upscaling, built-in AnimeThemes openings and endings, airing calendar, and themed widgets. Free, code is public (UPL, based on GPLv3), no ads or analytics.",
+            "source": "https://github.com/patrykjaki/editotsu",
+            "added": "2026-12-31"
+        },
+        {
             "name": "MoeList",
             "description": "Another unofficial Android MAL(MyAnimeList) client, track your progress in both anime and mangas. See top charts, search, and manage your list.",
             "source": "https://github.com/axiel7/MoeList",
