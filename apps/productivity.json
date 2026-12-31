@@ -379,6 +379,13 @@
             "source": "https://github.com/Townsvilledh/free-agent",
             "added": "2026-12-14",
             "website": "https://bitcoin-or-nothing.pages.dev/invite"
+        },
+        {
+            "name": "OmniVault",
+            "description": "OmniVault keeps notes, links, screenshots and files in nested folders and syncs them between your Android phone and Windows PC over your own Wi-Fi. Every device holds a full copy, so it works offline and catches up later. No account, no cloud.",
+            "source": "https://github.com/webtools-dotcom/OmniVault",
+            "added": "2027-01-01",
+            "website": "https://webtools-dotcom.github.io/OmniVault/"
         }
     ]
 }
