@@ -508,6 +508,13 @@
             "added": "2026-09-16"
         },
         {
+            "name": "ReNotify",
+            "description": "Keeps every notification you receive, including the ones you swiped away. Search the history, put a notification back into the notification bar, turn it into a reminder, or hide and silence notifications with rules. Everything stays on the phone. Every feature of the open source edition is free, without ads.",
+            "source": "https://github.com/Bahoz420/ReNotify-App-OpenSource",
+            "added": "2027-01-01",
+            "website": "https://re-notify.com"
+        },
+        {
             "name": "Ringdroid",
             "description": "The classic, open-source ringtone maker from early Android days. (Archived)",
             "source": "https://github.com/google/ringdroid",
