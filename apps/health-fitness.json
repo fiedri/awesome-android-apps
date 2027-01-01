@@ -53,6 +53,12 @@
             "added": "2026-09-16"
         },
         {
+            "name": "Outbound",
+            "description": "Plays your own copies of the Gateway tapes, with all 50 exercises explained and your progress kept. Also has guided binaural beats sessions, a tone generator for each ear and a private journal. No ads, no account and no internet permission.",
+            "source": "https://github.com/ai-2070/outbound-gateway-tapes",
+            "added": "2027-01-01"
+        },
+        {
             "name": "NightSight",
             "description": "An app to decrease screen brightness below the system's minimum level.",
             "source": "https://github.com/meghalagrawal/NightSight",
