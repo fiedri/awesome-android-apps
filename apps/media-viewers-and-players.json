@@ -3,6 +3,13 @@
     "emoji": "\u23ef",
     "apps": [
         {
+            "source": "https://github.com/aerheriusnovus-del/AirToss",
+            "added": "2027-01-02",
+            "name": "AirToss",
+            "description": "Open-source AirPlay 2 audio sender for Android and Windows, with optional Shizuku-assisted audio capture, system capture fallback, HomePod playback, stream-wide equalizer and local network receiver discovery.",
+            "website": "https://aerheriusnovus-del.github.io/AirToss/"
+        },
+        {
             "source": "https://github.com/jazzy1133/airvia",
             "added": "2026-10-04",
             "name": "Airvia",
