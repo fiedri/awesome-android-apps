@@ -3,6 +3,13 @@
     "emoji": "\ud83c\udfae",
     "apps": [
         {
+            "source": "https://github.com/abhiraj-tulsyan/eighth-rank",
+            "added": "2027-01-02",
+            "name": "8th Rank",
+            "description": "Play chess against Stockfish or Maia offline, turn mistakes into practice puzzles and join a live class with a shared board.",
+            "website": "https://8thrank.app"
+        },
+        {
             "name": "Lichess",
             "description": "The official chess application for lichess.org, this application is open source and free software. It is entirely free and without ads, now and forever.",
             "source": "https://github.com/veloce/lichobile",
