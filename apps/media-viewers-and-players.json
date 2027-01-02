@@ -47,6 +47,13 @@
             "website": "https://librera.mobi"
         },
         {
+            "name": "LilyBloom Music",
+            "description": "Free and open-source YouTube Music client with synced and karaoke lyrics, Listen Together rooms, a lyric video studio, and Android TV / Wear OS companions.",
+            "source": "https://github.com/21xthSerenade/LilyBloom-Music",
+            "added": "2027-01-02",
+            "website": "https://lilybloom-music.vercel.app/"
+        },
+        {
             "name": "Just (Video) Player",
             "description": "A simple and lightweight, yet polished and powerful Android video player based on ExoPlayer, compatible with Android 5+ and Android TV.",
             "source": "https://github.com/moneytoo/Player",
