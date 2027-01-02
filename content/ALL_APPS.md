@@ -43,6 +43,7 @@
 ## Recently Added
 | App | Category | Added | Store |
 |-----|----------|-------|-------|
+| **[`8th Rank`](https://github.com/abhiraj-tulsyan/eighth-rank "link")** | [🎮 Games](#games) | 2027-01-02 | [`[website]`](https://8thrank.app "website") |
 | **[`Annapurna`](https://github.com/shashanks1011/annapurna "link")** | [🏠 Life Style](#life-style) | 2026-12-14 |  |
 | **[`yoio`](https://github.com/bitchballout/yoio-bot "link")** | [👩‍🔧 Productivity](#productivity) | 2026-12-12 | [`[website]`](https://yoio.is-a.software "website") |
 | **[`AndCode`](https://github.com/yuga-hashimoto/and-code "link")** | [💻 Programming](#programming) | 2026-12-12 | [`[f-droid]`](https://f-droid.org/packages/com.yugahashimoto.andcode/ "f-droid") |
@@ -277,6 +278,7 @@
 
 | App | Status | Description | Stars | Last commit | Links |
 |-----|--------|-------------|-------|-------------|-------|
+| **[`8th Rank`](https://github.com/abhiraj-tulsyan/eighth-rank "link")** |  | Play chess against Stockfish or Maia offline, turn mistakes into practice puzzles and join a live class with a shared board. | ![Stars](https://badgen.net/github/stars/abhiraj-tulsyan/eighth-rank) | ![last commit](https://img.shields.io/github/last-commit/abhiraj-tulsyan/eighth-rank) | [`[website]`](https://8thrank.app "website") |
 | **[`Anti-mine`](https://github.com/lucasnlm/antimine-android "link")** | ![healthy](https://img.shields.io/badge/status-healthy-success) | A modern, minimalist puzzle game inspired by Minesweeper. | 793 | ![last commit](https://img.shields.io/github/last-commit/lucasnlm/antimine-android) | [`[playstore]`](https://play.google.com/store/apps/details?id=com.logical.minato "playstore") |
 | **[`Bintris`](https://github.com/Lallassu/bintris "link")** | ![inactive](https://img.shields.io/badge/status-inactive-yellow) | A game that combines the mechanics of Tetris with binary numbers. | 165 | ![last commit](https://img.shields.io/github/last-commit/Lallassu/bintris) |  |
 | **[`Blockinger`](https://github.com/vocollapse/Blockinger "link")** | ![no_open_code](https://img.shields.io/badge/status-no_open_code-orange) | A classic Tetris clone with customizable controls. | 222 | ![last commit](https://img.shields.io/github/last-commit/vocollapse/Blockinger) |  |
