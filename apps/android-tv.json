@@ -30,6 +30,13 @@
             "added": "2026-09-16"
         },
         {
+            "name": "TappyTV",
+            "description": "A simple, free IPTV player for Android TV: your own M3U lists, favorites, and filters for country and quality.",
+            "source": "https://github.com/tylerdurden4285/TappyTV",
+            "added": "2027-01-02",
+            "website": "https://tylerdurden4285.github.io/TappyTV/"
+        },
+        {
             "name": "Vineyard",
             "description": "An open-source client for the Vine video service on Android TV. (Archived)",
             "source": "https://github.com/hitherejoe/Vineyard",
