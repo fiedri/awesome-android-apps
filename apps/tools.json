@@ -612,7 +612,7 @@
             "description": "A developer tool to intercept and debug URL schemes.",
             "source": "https://github.com/SimonMarquis/Android-UrlSchemeInterceptor",
             "added": "2026-09-16",
-            "playstore": "https://play.google.com/store/apps/details?id=fr.smarquis.usi.sample"
+            "playstore": "https://play.google.com/store/apps/details?id=fr.smarquis.usi.sample"         },         {             "name": "Utaaro",             "description": "Download public videos and audio by pasting or sharing a link, with quality choices and file sizes, MP4 and MP3 output, photos and thumbnails, playlists, a WhatsApp Status saver, a PIN vault and dark mode, free with no ads or tracking.",             "source": "https://github.com/utaaro/utaaro",             "added": "2027-01-02",             "website": "https://utaaro.com"
         },
         {
             "name": "v2rayNG",
